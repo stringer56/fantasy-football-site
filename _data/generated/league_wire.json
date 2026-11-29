@@ -2,14 +2,23 @@
   "schema_version": 1,
   "season": 2026,
   "week": 12,
-  "generated_at": "2026-11-29T17:05:55Z",
+  "generated_at": "2026-11-29T23:09:06Z",
   "coverage_status": "ready",
   "items": [
+    {
+      "headline_id": "record:2026-w12-baseball-furies--maine-moose:maine-moose:weekly-score:record-watch",
+      "category": "Record Watch",
+      "headline": "Record Watch",
+      "detail": "Maine Moose is 19.56 points from the verified Top-25 cutoff.",
+      "week": 12,
+      "source": "normalized_yahoo_and_verified_history",
+      "path": "/records/"
+    },
     {
       "headline_id": "week-12:high-score",
       "category": "Week in Review",
       "headline": "Maine Moose leads Week 12 scoring",
-      "detail": "The week's current high is 68.30 points.",
+      "detail": "The week's current high is 142.64 points.",
       "week": 12,
       "source": "normalized_yahoo",
       "path": "/2026/week/12/"
