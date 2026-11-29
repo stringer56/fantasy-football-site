@@ -2,11 +2,11 @@
   "schema_version": 1,
   "season": 2026,
   "week": 12,
-  "generated_at": "2026-11-29T08:23:45Z",
+  "generated_at": "2026-11-29T17:05:55Z",
   "data_status": "ready",
   "freshness": {
     "status": "current",
-    "source_updated_at": "2026-11-29T08:23:45Z",
+    "source_updated_at": "2026-11-29T17:05:55Z",
     "label": "Updated from Yahoo"
   },
   "standings": [
@@ -323,7 +323,7 @@
           "team_id": 2,
           "record": "5-6-0",
           "score": 48.06,
-          "projected_score": 116.46,
+          "projected_score": 116.01,
           "roster": [
             {
               "player_key": "470.p.30123",
@@ -468,7 +468,7 @@
           "team_id": 11,
           "record": "6-5-0",
           "score": 49.44,
-          "projected_score": 115.42,
+          "projected_score": 115.27,
           "roster": [
             {
               "player_key": "470.p.29369",
@@ -660,7 +660,7 @@
           "team_id": 3,
           "record": "7-4-0",
           "score": 18.4,
-          "projected_score": 94.27,
+          "projected_score": 95.09,
           "roster": [
             {
               "player_key": "470.p.41786",
@@ -805,7 +805,7 @@
           "team_id": 12,
           "record": "4-7-0",
           "score": 10.7,
-          "projected_score": 99.88,
+          "projected_score": 99.6,
           "roster": [
             {
               "player_key": "470.p.25812",
@@ -997,7 +997,7 @@
           "team_id": 7,
           "record": "8-3-0",
           "score": 68.3,
-          "projected_score": 134.2,
+          "projected_score": 134.27,
           "roster": [
             {
               "player_key": "470.p.40030",
@@ -1142,7 +1142,7 @@
           "team_id": 10,
           "record": "3-8-0",
           "score": 31.5,
-          "projected_score": 108.05,
+          "projected_score": 108.11,
           "roster": [
             {
               "player_key": "470.p.30973",
@@ -1334,7 +1334,7 @@
           "team_id": 1,
           "record": "4-6-1",
           "score": 46.6,
-          "projected_score": 105.67,
+          "projected_score": 105.49,
           "roster": [
             {
               "player_key": "470.p.9265",
@@ -1471,7 +1471,7 @@
           "team_id": 4,
           "record": "4-7-0",
           "score": 59.24,
-          "projected_score": 102.29,
+          "projected_score": 103.49,
           "roster": [
             {
               "player_key": "470.p.30977",
@@ -1671,7 +1671,7 @@
           "team_id": 5,
           "record": "6-5-0",
           "score": 29.1,
-          "projected_score": 117.51,
+          "projected_score": 117.42,
           "roster": [
             {
               "player_key": "470.p.42623",
@@ -1816,7 +1816,7 @@
           "team_id": 9,
           "record": "8-3-0",
           "score": 4.4,
-          "projected_score": 113.94,
+          "projected_score": 98.22,
           "roster": [
             {
               "player_key": "470.p.32671",
@@ -1843,14 +1843,6 @@
               "status": null
             },
             {
-              "player_key": "470.p.32703",
-              "player_name": "Tee Higgins",
-              "nfl_team": null,
-              "primary_position": null,
-              "selected_position": "WR",
-              "status": null
-            },
-            {
               "player_key": "470.p.40041",
               "player_name": "Jaxon Smith-Njigba",
               "nfl_team": null,
@@ -1872,6 +1864,14 @@
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "W/R/T",
+              "status": null
+            },
+            {
+              "player_key": "470.p.32703",
+              "player_name": "Tee Higgins",
+              "nfl_team": null,
+              "primary_position": null,
+              "selected_position": "BN",
               "status": null
             },
             {
@@ -2008,7 +2008,7 @@
           "team_id": 6,
           "record": "5-6-0",
           "score": 5.1,
-          "projected_score": 116.18,
+          "projected_score": 116.12,
           "roster": [
             {
               "player_key": "470.p.40896",
@@ -2153,7 +2153,7 @@
           "team_id": 8,
           "record": "5-5-1",
           "score": 21.2,
-          "projected_score": 104.48,
+          "projected_score": 104.42,
           "roster": [
             {
               "player_key": "470.p.30125",
