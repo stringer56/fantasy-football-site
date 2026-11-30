@@ -2,11 +2,11 @@
   "schema_version": 1,
   "season": 2026,
   "week": 12,
-  "generated_at": "2026-11-29T23:09:06Z",
+  "generated_at": "2026-11-30T04:15:53Z",
   "data_status": "ready",
   "freshness": {
     "status": "current",
-    "source_updated_at": "2026-11-29T23:09:06Z",
+    "source_updated_at": "2026-11-30T04:15:53Z",
     "label": "Updated from Yahoo"
   },
   "standings": [
@@ -467,8 +467,8 @@
           "team_key": "470.l.26455.t.11",
           "team_id": 11,
           "record": "6-5-0",
-          "score": 73.84,
-          "projected_score": 105.67,
+          "score": 93.94,
+          "projected_score": 106.25,
           "roster": [
             {
               "player_key": "470.p.29369",
@@ -659,8 +659,8 @@
           "team_key": "470.l.26455.t.3",
           "team_id": 3,
           "record": "7-4-0",
-          "score": 87.32,
-          "projected_score": 98.61,
+          "score": 109.62,
+          "projected_score": 109.76,
           "roster": [
             {
               "player_key": "470.p.41786",
@@ -804,8 +804,8 @@
           "team_key": "470.l.26455.t.12",
           "team_id": 12,
           "record": "4-7-0",
-          "score": 91.74,
-          "projected_score": 115.23,
+          "score": 96.94,
+          "projected_score": 111.87,
           "roster": [
             {
               "player_key": "470.p.25812",
@@ -1141,8 +1141,8 @@
           "team_key": "470.l.26455.t.10",
           "team_id": 10,
           "record": "3-8-0",
-          "score": 110.06,
-          "projected_score": 127.28,
+          "score": 120.04,
+          "projected_score": 120.27,
           "roster": [
             {
               "player_key": "470.p.30973",
@@ -1333,8 +1333,8 @@
           "team_key": "470.l.26455.t.1",
           "team_id": 1,
           "record": "4-6-1",
-          "score": 81.3,
-          "projected_score": 91.71,
+          "score": 93.3,
+          "projected_score": 93.3,
           "roster": [
             {
               "player_key": "470.p.9265",
@@ -1470,8 +1470,8 @@
           "team_key": "470.l.26455.t.4",
           "team_id": 4,
           "record": "4-7-0",
-          "score": 78.84,
-          "projected_score": 107.0,
+          "score": 87.64,
+          "projected_score": 105.83,
           "roster": [
             {
               "player_key": "470.p.30977",
@@ -1670,8 +1670,8 @@
           "team_key": "470.l.26455.t.5",
           "team_id": 5,
           "record": "6-5-0",
-          "score": 58.2,
-          "projected_score": 109.92,
+          "score": 96.16,
+          "projected_score": 108.66,
           "roster": [
             {
               "player_key": "470.p.42623",
@@ -1815,8 +1815,8 @@
           "team_key": "470.l.26455.t.9",
           "team_id": 9,
           "record": "8-3-0",
-          "score": 101.64,
-          "projected_score": 121.19,
+          "score": 123.04,
+          "projected_score": 123.04,
           "roster": [
             {
               "player_key": "470.p.32671",
@@ -2007,8 +2007,8 @@
           "team_key": "470.l.26455.t.6",
           "team_id": 6,
           "record": "5-6-0",
-          "score": 88.28,
-          "projected_score": 107.7,
+          "score": 118.1,
+          "projected_score": 118.1,
           "roster": [
             {
               "player_key": "470.p.40896",
@@ -2152,8 +2152,8 @@
           "team_key": "470.l.26455.t.8",
           "team_id": 8,
           "record": "5-5-1",
-          "score": 95.8,
-          "projected_score": 114.51,
+          "score": 112.8,
+          "projected_score": 113.23,
           "roster": [
             {
               "player_key": "470.p.30125",
@@ -2342,27 +2342,27 @@
     {
       "fact_id": "lowest-score",
       "label": "Lowest score",
-      "value": 58.2,
-      "franchise_id": "crazy-wazs-team",
-      "display_name": "Chris's Crazy Team"
+      "value": 87.64,
+      "franchise_id": "buffalo-bravado",
+      "display_name": "Buffalo Bravados"
     },
     {
       "fact_id": "highest-combined",
       "label": "Highest combined score",
-      "value": 252.7,
+      "value": 262.68,
       "matchup_id": "2026-w12-baseball-furies--maine-moose"
     },
     {
       "fact_id": "biggest-win",
       "label": "Biggest lead",
-      "value": 43.44,
+      "value": 26.88,
       "matchup_id": "2026-w12-crazy-wazs-team--north-town-ninnyhammers"
     },
     {
       "fact_id": "closest-game",
       "label": "Closest game",
-      "value": 2.46,
-      "matchup_id": "2026-w12-buffalo-bravado--van-cortlant-rangers"
+      "value": 5.3,
+      "matchup_id": "2026-w12-greendale-human-beings--new-jersey-giants"
     },
     {
       "fact_id": "longest-active-streak",

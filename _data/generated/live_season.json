@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "season": 2026,
-  "generated_at": "2026-11-29T23:09:06Z",
+  "generated_at": "2026-11-30T04:15:53Z",
   "data_status": "ready",
   "freshness": {
     "status": "current",
-    "source_updated_at": "2026-11-29T23:09:06Z",
+    "source_updated_at": "2026-11-30T04:15:53Z",
     "label": "Updated from Yahoo"
   },
   "source": {
@@ -46,7 +46,7 @@
     "end_date": null,
     "is_finished": false,
     "league_logo_url": null,
-    "source_update_timestamp": "2026-11-29T23:09:06Z"
+    "source_update_timestamp": "2026-11-30T04:15:53Z"
   },
   "standings": [
     {
@@ -506,8 +506,8 @@
           "team_key": "470.l.26455.t.11",
           "team_id": 11,
           "record": "6-5-0",
-          "score": 73.84,
-          "projected_score": 105.67,
+          "score": 93.94,
+          "projected_score": 106.25,
           "roster": [
             {
               "player_key": "470.p.29369",
@@ -698,8 +698,8 @@
           "team_key": "470.l.26455.t.3",
           "team_id": 3,
           "record": "7-4-0",
-          "score": 87.32,
-          "projected_score": 98.61,
+          "score": 109.62,
+          "projected_score": 109.76,
           "roster": [
             {
               "player_key": "470.p.41786",
@@ -843,8 +843,8 @@
           "team_key": "470.l.26455.t.12",
           "team_id": 12,
           "record": "4-7-0",
-          "score": 91.74,
-          "projected_score": 115.23,
+          "score": 96.94,
+          "projected_score": 111.87,
           "roster": [
             {
               "player_key": "470.p.25812",
@@ -1180,8 +1180,8 @@
           "team_key": "470.l.26455.t.10",
           "team_id": 10,
           "record": "3-8-0",
-          "score": 110.06,
-          "projected_score": 127.28,
+          "score": 120.04,
+          "projected_score": 120.27,
           "roster": [
             {
               "player_key": "470.p.30973",
@@ -1372,8 +1372,8 @@
           "team_key": "470.l.26455.t.1",
           "team_id": 1,
           "record": "4-6-1",
-          "score": 81.3,
-          "projected_score": 91.71,
+          "score": 93.3,
+          "projected_score": 93.3,
           "roster": [
             {
               "player_key": "470.p.9265",
@@ -1509,8 +1509,8 @@
           "team_key": "470.l.26455.t.4",
           "team_id": 4,
           "record": "4-7-0",
-          "score": 78.84,
-          "projected_score": 107.0,
+          "score": 87.64,
+          "projected_score": 105.83,
           "roster": [
             {
               "player_key": "470.p.30977",
@@ -1709,8 +1709,8 @@
           "team_key": "470.l.26455.t.5",
           "team_id": 5,
           "record": "6-5-0",
-          "score": 58.2,
-          "projected_score": 109.92,
+          "score": 96.16,
+          "projected_score": 108.66,
           "roster": [
             {
               "player_key": "470.p.42623",
@@ -1854,8 +1854,8 @@
           "team_key": "470.l.26455.t.9",
           "team_id": 9,
           "record": "8-3-0",
-          "score": 101.64,
-          "projected_score": 121.19,
+          "score": 123.04,
+          "projected_score": 123.04,
           "roster": [
             {
               "player_key": "470.p.32671",
@@ -2046,8 +2046,8 @@
           "team_key": "470.l.26455.t.6",
           "team_id": 6,
           "record": "5-6-0",
-          "score": 88.28,
-          "projected_score": 107.7,
+          "score": 118.1,
+          "projected_score": 118.1,
           "roster": [
             {
               "player_key": "470.p.40896",
@@ -2191,8 +2191,8 @@
           "team_key": "470.l.26455.t.8",
           "team_id": 8,
           "record": "5-5-1",
-          "score": 95.8,
-          "projected_score": 114.51,
+          "score": 112.8,
+          "projected_score": 113.23,
           "roster": [
             {
               "player_key": "470.p.30125",
@@ -2371,7 +2371,7 @@
     }
   ],
   "featured_matchup": {
-    "matchup_id": "2026-w12-albany-kneelers--turnbull-acs",
+    "matchup_id": "2026-w12-ayahuasca-rush--vegas-vandals",
     "week": 12,
     "status": "live",
     "status_label": "In Progress",
@@ -2381,135 +2381,127 @@
     "winner_franchise_id": null,
     "teams": [
       {
-        "franchise_id": "albany-kneelers",
-        "display_name": "Albany Redskins",
-        "canonical_name": "Albany Redskins",
-        "short_name": "Redskins",
-        "path": "/teams/albany-kneelers/",
-        "identity_image": "/assets/img/franchises/albany-kneelers/helmet-2026.png",
-        "identity_alt": "Albany Redskins black 3D football helmet with the approved team emblem",
-        "primary_color": "#111827",
-        "team_key": "470.l.26455.t.2",
-        "team_id": 2,
-        "record": "5-6-0",
-        "score": 102.16,
-        "projected_score": 102.16,
+        "franchise_id": "ayahuasca-rush",
+        "display_name": "Ayahuasca Rush",
+        "canonical_name": "Ayahuasca Rush",
+        "short_name": "Rush",
+        "path": "/teams/ayahuasca-rush/",
+        "identity_image": "/assets/img/franchises/ayahuasca-rush/helmet-2026.jpg",
+        "identity_alt": "Ayahuasca Rush green 3D football helmet with a leaf emblem",
+        "primary_color": "#2e7d32",
+        "team_key": "470.l.26455.t.3",
+        "team_id": 3,
+        "record": "7-4-0",
+        "score": 109.62,
+        "projected_score": 109.76,
         "roster": [
           {
-            "player_key": "470.p.30123",
-            "player_name": "Patrick Mahomes",
+            "player_key": "470.p.41786",
+            "player_name": "Cam Ward",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "QB",
             "status": null
           },
           {
-            "player_key": "470.p.33423",
-            "player_name": "Javonte Williams",
+            "player_key": "470.p.33100",
+            "player_name": "Rico Dowdle",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "RB",
             "status": null
           },
           {
-            "player_key": "470.p.41922",
-            "player_name": "Cam Skattebo",
+            "player_key": "470.p.33508",
+            "player_name": "Rhamondre Stevenson",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "RB",
             "status": null
           },
           {
-            "player_key": "470.p.42697",
-            "player_name": "Caleb Douglas",
+            "player_key": "470.p.33393",
+            "player_name": "Ja'Marr Chase",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "WR",
             "status": null
           },
           {
-            "player_key": "470.p.32231",
-            "player_name": "Jakobi Meyers",
+            "player_key": "470.p.30994",
+            "player_name": "DJ Moore",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "WR",
             "status": null
           },
           {
-            "player_key": "470.p.26686",
-            "player_name": "Travis Kelce",
+            "player_key": "470.p.40065",
+            "player_name": "Michael Mayer",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "TE",
             "status": null
           },
           {
-            "player_key": "470.p.31905",
-            "player_name": "David Montgomery",
+            "player_key": "470.p.31056",
+            "player_name": "Mark Andrews",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "W/R/T",
             "status": null
           },
           {
-            "player_key": "470.p.40915",
-            "player_name": "Adonai Mitchell",
+            "player_key": "470.p.40878",
+            "player_name": "Brock Bowers",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "BN",
             "status": null
           },
           {
-            "player_key": "470.p.31896",
-            "player_name": "DK Metcalf",
+            "player_key": "470.p.33538",
+            "player_name": "Kenny Gainwell",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "BN",
             "status": null
           },
           {
-            "player_key": "470.p.34320",
-            "player_name": "Jordan Mason",
+            "player_key": "470.p.34120",
+            "player_name": "Kyren Williams",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "BN",
             "status": null
           },
           {
-            "player_key": "470.p.41825",
-            "player_name": "Tyler Shough",
+            "player_key": "470.p.32696",
+            "player_name": "Jordan Love",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "BN",
             "status": null
           },
           {
-            "player_key": "470.p.40102",
-            "player_name": "Tucker Kraft",
+            "player_key": "470.p.26699",
+            "player_name": "Keenan Allen",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "BN",
             "status": null
           },
           {
-            "player_key": "470.p.31856",
-            "player_name": "Josh Jacobs",
-            "nfl_team": null,
-            "primary_position": null,
-            "selected_position": "BN",
-            "status": null
-          },
-          {
-            "player_key": "470.p.31883",
-            "player_name": "A.J. Brown",
+            "player_key": "470.p.31002",
+            "player_name": "Lamar Jackson",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "IR",
             "status": null
           },
           {
-            "player_key": "470.p.41499",
-            "player_name": "Spencer Shrader",
+            "player_key": "470.p.40819",
+            "player_name": "Brandon Aubrey",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "K",
@@ -2517,128 +2509,144 @@
           },
           {
             "player_key": null,
-            "player_name": "Jaguars",
+            "player_name": "Chargers",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "DEF",
+            "status": null
+          },
+          {
+            "player_key": null,
+            "player_name": "Seahawks",
+            "nfl_team": null,
+            "primary_position": null,
+            "selected_position": "BN",
             "status": null
           }
         ]
       },
       {
-        "franchise_id": "turnbull-acs",
-        "display_name": "Turnbull AC’s",
-        "canonical_name": "Turnbull AC's",
-        "short_name": "Turnbull",
-        "path": "/teams/turnbull-acs/",
-        "identity_image": "/assets/img/franchises/turnbull-acs/helmet-2026.png",
-        "identity_alt": "Turnbull AC's commissioner-approved 3D football helmet",
-        "primary_color": "#7e22ce",
-        "team_key": "470.l.26455.t.11",
-        "team_id": 11,
-        "record": "6-5-0",
-        "score": 73.84,
-        "projected_score": 105.67,
+        "franchise_id": "vegas-vandals",
+        "display_name": "Vegas Vandals",
+        "canonical_name": "Vegas Vandals",
+        "short_name": "Vandals",
+        "path": "/teams/vegas-vandals/",
+        "identity_image": "/assets/img/franchises/vegas-vandals/helmet-2026.png",
+        "identity_alt": "Vegas Vandals commissioner-approved 3D football helmet",
+        "primary_color": "#991b1b",
+        "team_key": "470.l.26455.t.12",
+        "team_id": 12,
+        "record": "4-7-0",
+        "score": 96.94,
+        "projected_score": 111.87,
         "roster": [
           {
-            "player_key": "470.p.29369",
-            "player_name": "Dak Prescott",
+            "player_key": "470.p.25812",
+            "player_name": "Kirk Cousins",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "QB",
             "status": null
           },
           {
-            "player_key": "470.p.41791",
-            "player_name": "Ashton Jeanty",
+            "player_key": "470.p.33514",
+            "player_name": "Chuba Hubbard",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "RB",
             "status": null
           },
           {
-            "player_key": "470.p.33991",
-            "player_name": "Breece Hall",
+            "player_key": "470.p.30972",
+            "player_name": "Saquon Barkley",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "RB",
             "status": null
           },
           {
-            "player_key": "470.p.32687",
-            "player_name": "CeeDee Lamb",
+            "player_key": "470.p.33966",
+            "player_name": "Chris Olave",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "WR",
             "status": null
           },
           {
-            "player_key": "470.p.41824",
-            "player_name": "Luther Burden III",
+            "player_key": "470.p.27535",
+            "player_name": "Mike Evans",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "WR",
             "status": null
           },
           {
-            "player_key": "470.p.34099",
-            "player_name": "Chig Okonkwo",
+            "player_key": "470.p.31840",
+            "player_name": "T.J. Hockenson",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "TE",
             "status": null
           },
           {
-            "player_key": "470.p.28534",
-            "player_name": "Stefon Diggs",
+            "player_key": "470.p.41807",
+            "player_name": "Omarion Hampton",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "W/R/T",
             "status": null
           },
           {
-            "player_key": "470.p.34218",
-            "player_name": "Brock Purdy",
+            "player_key": "470.p.40981",
+            "player_name": "Braelon Allen",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "BN",
             "status": null
           },
           {
-            "player_key": "470.p.42669",
-            "player_name": "Germie Bernard",
+            "player_key": "470.p.33113",
+            "player_name": "Juwan Johnson",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "BN",
             "status": null
           },
           {
-            "player_key": "470.p.41804",
-            "player_name": "Emeka Egbuka",
+            "player_key": "470.p.42652",
+            "player_name": "Omar Cooper Jr.",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "BN",
             "status": null
           },
           {
-            "player_key": "470.p.42010",
-            "player_name": "Jacory Croskey-Merritt",
+            "player_key": "470.p.40901",
+            "player_name": "Rome Odunze",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "BN",
             "status": null
           },
           {
-            "player_key": "470.p.40048",
-            "player_name": "Dalton Kincaid",
+            "player_key": "470.p.32676",
+            "player_name": "Justin Herbert",
             "nfl_team": null,
             "primary_position": null,
-            "selected_position": "IR",
+            "selected_position": "BN",
             "status": null
           },
           {
-            "player_key": "470.p.41062",
-            "player_name": "Cam Little",
+            "player_key": "470.p.42025",
+            "player_name": "Kyle Monangai",
+            "nfl_team": null,
+            "primary_position": null,
+            "selected_position": "BN",
+            "status": null
+          },
+          {
+            "player_key": "470.p.40835",
+            "player_name": "Jake Bates",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "K",
@@ -2646,64 +2654,56 @@
           },
           {
             "player_key": null,
-            "player_name": "Buccaneers",
+            "player_name": "Bengals",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "DEF",
-            "status": null
-          },
-          {
-            "player_key": null,
-            "player_name": "Steelers",
-            "nfl_team": null,
-            "primary_position": null,
-            "selected_position": "BN",
             "status": null
           }
         ]
       }
     ],
     "historical_context": {
-      "series_path": "/head-to-head/?a=albany-kneelers&b=turnbull-acs",
-      "meetings": 6,
-      "wins_a": 3,
-      "wins_b": 3,
+      "series_path": "/head-to-head/?a=ayahuasca-rush&b=vegas-vandals",
+      "meetings": 5,
+      "wins_a": 5,
+      "wins_b": 0,
       "ties": 0,
-      "franchise_a_id": "albany-kneelers",
+      "franchise_a_id": "ayahuasca-rush",
       "most_recent_meeting": {
-        "matchup_id": "2025-w03-02-10",
+        "matchup_id": "2025-w05-03-11",
         "season": 2025,
-        "week": 3,
+        "week": 5,
         "game_type": "regular_season",
         "playoff_round": null,
         "tie": false,
         "team_a": {
-          "franchise_id": "albany-kneelers",
-          "display_name": "Albany Redskins",
-          "path": "/teams/albany-kneelers/",
-          "score": 102.26
+          "franchise_id": "ayahuasca-rush",
+          "display_name": "Ayahuasca Rush",
+          "path": "/teams/ayahuasca-rush/",
+          "score": 123.82
         },
         "team_b": {
-          "franchise_id": "turnbull-acs",
-          "display_name": "Turnbull AC's",
-          "path": "/teams/turnbull-acs/",
-          "score": 118.72
+          "franchise_id": "vegas-vandals",
+          "display_name": "Vegas Vandals",
+          "path": "/teams/vegas-vandals/",
+          "score": 114.0
         },
         "winner": {
-          "franchise_id": "turnbull-acs",
-          "display_name": "Turnbull AC's"
+          "franchise_id": "ayahuasca-rush",
+          "display_name": "Ayahuasca Rush"
         },
-        "margin": 16.46,
-        "combined_score": 220.98
+        "margin": 9.82,
+        "combined_score": 237.82
       },
       "current_series_streak": {
-        "franchise_id": "turnbull-acs",
-        "wins": 2,
-        "against_franchise_id": "albany-kneelers",
-        "start_season": 2024,
-        "start_week": 4,
+        "franchise_id": "ayahuasca-rush",
+        "wins": 5,
+        "against_franchise_id": "vegas-vandals",
+        "start_season": 2022,
+        "start_week": 3,
         "end_season": 2025,
-        "end_week": 3
+        "end_week": 5
       }
     }
   },
@@ -2718,27 +2718,27 @@
     {
       "fact_id": "lowest-score",
       "label": "Lowest score",
-      "value": 58.2,
-      "franchise_id": "crazy-wazs-team",
-      "display_name": "Chris's Crazy Team"
+      "value": 87.64,
+      "franchise_id": "buffalo-bravado",
+      "display_name": "Buffalo Bravados"
     },
     {
       "fact_id": "highest-combined",
       "label": "Highest combined score",
-      "value": 252.7,
+      "value": 262.68,
       "matchup_id": "2026-w12-baseball-furies--maine-moose"
     },
     {
       "fact_id": "biggest-win",
       "label": "Biggest lead",
-      "value": 43.44,
+      "value": 26.88,
       "matchup_id": "2026-w12-crazy-wazs-team--north-town-ninnyhammers"
     },
     {
       "fact_id": "closest-game",
       "label": "Closest game",
-      "value": 2.46,
-      "matchup_id": "2026-w12-buffalo-bravado--van-cortlant-rangers"
+      "value": 5.3,
+      "matchup_id": "2026-w12-greendale-human-beings--new-jersey-giants"
     },
     {
       "fact_id": "longest-active-streak",
@@ -2816,8 +2816,8 @@
           "team_key": "470.l.26455.t.11",
           "team_id": 11,
           "record": "6-5-0",
-          "score": 73.84,
-          "projected_score": 105.67,
+          "score": 93.94,
+          "projected_score": 106.25,
           "roster": [
             {
               "player_key": "470.p.29369",
@@ -2977,8 +2977,8 @@
           "team_key": "470.l.26455.t.12",
           "team_id": 12,
           "record": "4-7-0",
-          "score": 91.74,
-          "projected_score": 115.23,
+          "score": 96.94,
+          "projected_score": 111.87,
           "roster": [
             {
               "player_key": "470.p.25812",
@@ -3307,8 +3307,8 @@
           "team_key": "470.l.26455.t.1",
           "team_id": 1,
           "record": "4-6-1",
-          "score": 81.3,
-          "projected_score": 91.71,
+          "score": 93.3,
+          "projected_score": 93.3,
           "roster": [
             {
               "player_key": "470.p.9265",
@@ -3468,8 +3468,8 @@
           "team_key": "470.l.26455.t.9",
           "team_id": 9,
           "record": "8-3-0",
-          "score": 101.64,
-          "projected_score": 121.19,
+          "score": 123.04,
+          "projected_score": 123.04,
           "roster": [
             {
               "player_key": "470.p.32671",
@@ -3629,8 +3629,8 @@
           "team_key": "470.l.26455.t.8",
           "team_id": 8,
           "record": "5-5-1",
-          "score": 95.8,
-          "projected_score": 114.51,
+          "score": 112.8,
+          "projected_score": 113.23,
           "roster": [
             {
               "player_key": "470.p.30125",
@@ -3798,8 +3798,8 @@
           "team_key": "470.l.26455.t.10",
           "team_id": 10,
           "record": "3-8-0",
-          "score": 110.06,
-          "projected_score": 127.28,
+          "score": 120.04,
+          "projected_score": 120.27,
           "roster": [
             {
               "player_key": "470.p.30973",
@@ -3959,8 +3959,8 @@
           "team_key": "470.l.26455.t.6",
           "team_id": 6,
           "record": "5-6-0",
-          "score": 88.28,
-          "projected_score": 107.7,
+          "score": 118.1,
+          "projected_score": 118.1,
           "roster": [
             {
               "player_key": "470.p.40896",
@@ -4128,8 +4128,8 @@
           "team_key": "470.l.26455.t.5",
           "team_id": 5,
           "record": "6-5-0",
-          "score": 58.2,
-          "projected_score": 109.92,
+          "score": 96.16,
+          "projected_score": 108.66,
           "roster": [
             {
               "player_key": "470.p.42623",
@@ -4466,8 +4466,8 @@
           "team_key": "470.l.26455.t.4",
           "team_id": 4,
           "record": "4-7-0",
-          "score": 78.84,
-          "projected_score": 107.0,
+          "score": 87.64,
+          "projected_score": 105.83,
           "roster": [
             {
               "player_key": "470.p.30977",
@@ -4635,8 +4635,8 @@
           "team_key": "470.l.26455.t.3",
           "team_id": 3,
           "record": "7-4-0",
-          "score": 87.32,
-          "projected_score": 98.61,
+          "score": 109.62,
+          "projected_score": 109.76,
           "roster": [
             {
               "player_key": "470.p.41786",
