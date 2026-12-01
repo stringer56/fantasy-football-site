@@ -2,9 +2,18 @@
   "schema_version": 1,
   "season": 2026,
   "week": 12,
-  "generated_at": "2026-11-30T15:59:29Z",
+  "generated_at": "2026-12-01T06:40:49Z",
   "coverage_status": "ready",
   "items": [
+    {
+      "headline_id": "record:2026-w12-ayahuasca-rush--vegas-vandals:vegas-vandals:weekly-score:record-watch",
+      "category": "Record Watch",
+      "headline": "Record Watch",
+      "detail": "Vegas Vandals is 19.26 points from the verified Top-25 cutoff.",
+      "week": 12,
+      "source": "normalized_yahoo_and_verified_history",
+      "path": "/records/"
+    },
     {
       "headline_id": "record:2026-w12-baseball-furies--maine-moose:maine-moose:weekly-score:record-watch",
       "category": "Record Watch",
@@ -17,8 +26,8 @@
     {
       "headline_id": "week-12:high-score",
       "category": "Week in Review",
-      "headline": "Maine Moose leads Week 12 scoring",
-      "detail": "The week's current high is 142.64 points.",
+      "headline": "Vegas Vandals leads Week 12 scoring",
+      "detail": "The week's current high is 142.94 points.",
       "week": 12,
       "source": "normalized_yahoo",
       "path": "/2026/week/12/"
