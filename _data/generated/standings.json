@@ -6,14 +6,14 @@
       "team_key": "470.l.26455.t.9",
       "team_id": 9,
       "team_name": "North town Ninnyhammers",
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
       "ties": 0,
-      "winning_percentage": 0.727273,
-      "points_for": 1563.12,
-      "points_against": 1260.02,
+      "winning_percentage": 0.75,
+      "points_for": 1686.16,
+      "points_against": 1366.48,
       "streak": {
-        "type": "loss",
+        "type": "win",
         "value": 1
       },
       "playoff_seed": null
@@ -23,15 +23,15 @@
       "team_key": "470.l.26455.t.7",
       "team_id": 7,
       "team_name": "Maine Moose",
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
       "ties": 0,
-      "winning_percentage": 0.727273,
-      "points_for": 1358.14,
-      "points_against": 1209.42,
+      "winning_percentage": 0.75,
+      "points_for": 1500.78,
+      "points_against": 1329.46,
       "streak": {
         "type": "win",
-        "value": 5
+        "value": 6
       },
       "playoff_seed": null
     },
@@ -41,14 +41,14 @@
       "team_id": 3,
       "team_name": "Ayahuasca Rush",
       "wins": 7,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
-      "winning_percentage": 0.636364,
-      "points_for": 1268.28,
-      "points_against": 1306.06,
+      "winning_percentage": 0.583333,
+      "points_for": 1377.9,
+      "points_against": 1449.0,
       "streak": {
         "type": "loss",
-        "value": 2
+        "value": 3
       },
       "playoff_seed": null
     },
@@ -58,11 +58,28 @@
       "team_id": 11,
       "team_name": "Turnbull AC’s",
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "winning_percentage": 0.545455,
-      "points_for": 1345.2,
-      "points_against": 1235.22,
+      "winning_percentage": 0.5,
+      "points_for": 1445.14,
+      "points_against": 1337.38,
+      "streak": {
+        "type": "loss",
+        "value": 1
+      },
+      "playoff_seed": null
+    },
+    {
+      "rank": 5,
+      "team_key": "470.l.26455.t.6",
+      "team_id": 6,
+      "team_name": "Greendale Human Beings",
+      "wins": 6,
+      "losses": 6,
+      "ties": 0,
+      "winning_percentage": 0.5,
+      "points_for": 1317.88,
+      "points_against": 1341.18,
       "streak": {
         "type": "win",
         "value": 1
@@ -70,33 +87,16 @@
       "playoff_seed": null
     },
     {
-      "rank": 5,
-      "team_key": "470.l.26455.t.5",
-      "team_id": 5,
-      "team_name": "Chris's Crazy Team",
-      "wins": 6,
-      "losses": 5,
-      "ties": 0,
-      "winning_percentage": 0.545455,
-      "points_for": 1185.24,
-      "points_against": 1261.76,
-      "streak": {
-        "type": "loss",
-        "value": 2
-      },
-      "playoff_seed": null
-    },
-    {
       "rank": 6,
-      "team_key": "470.l.26455.t.8",
-      "team_id": 8,
-      "team_name": "New Jersey Giants",
-      "wins": 5,
-      "losses": 5,
-      "ties": 1,
+      "team_key": "470.l.26455.t.2",
+      "team_id": 2,
+      "team_name": "Albany Redskins",
+      "wins": 6,
+      "losses": 6,
+      "ties": 0,
       "winning_percentage": 0.5,
-      "points_for": 1159.68,
-      "points_against": 1229.78,
+      "points_for": 1309.78,
+      "points_against": 1499.22,
       "streak": {
         "type": "win",
         "value": 2
@@ -105,32 +105,32 @@
     },
     {
       "rank": 7,
-      "team_key": "470.l.26455.t.2",
-      "team_id": 2,
-      "team_name": "Albany Redskins",
-      "wins": 5,
+      "team_key": "470.l.26455.t.5",
+      "team_id": 5,
+      "team_name": "Chris's Crazy Team",
+      "wins": 6,
       "losses": 6,
       "ties": 0,
-      "winning_percentage": 0.454545,
-      "points_for": 1207.62,
-      "points_against": 1399.28,
+      "winning_percentage": 0.5,
+      "points_for": 1291.7,
+      "points_against": 1384.8,
       "streak": {
-        "type": "win",
-        "value": 1
+        "type": "loss",
+        "value": 3
       },
       "playoff_seed": null
     },
     {
       "rank": 8,
-      "team_key": "470.l.26455.t.6",
-      "team_id": 6,
-      "team_name": "Greendale Human Beings",
+      "team_key": "470.l.26455.t.8",
+      "team_id": 8,
+      "team_name": "New Jersey Giants",
       "wins": 5,
       "losses": 6,
-      "ties": 0,
-      "winning_percentage": 0.454545,
-      "points_for": 1199.78,
-      "points_against": 1227.98,
+      "ties": 1,
+      "winning_percentage": 0.458333,
+      "points_for": 1272.88,
+      "points_against": 1347.88,
       "streak": {
         "type": "loss",
         "value": 1
@@ -139,52 +139,52 @@
     },
     {
       "rank": 9,
-      "team_key": "470.l.26455.t.1",
-      "team_id": 1,
-      "team_name": "Van Cortlant Rangers",
-      "wins": 4,
-      "losses": 6,
-      "ties": 1,
-      "winning_percentage": 0.409091,
-      "points_for": 1239.16,
-      "points_against": 1218.52,
+      "team_key": "470.l.26455.t.4",
+      "team_id": 4,
+      "team_name": "Buffalo Bravados",
+      "wins": 5,
+      "losses": 7,
+      "ties": 0,
+      "winning_percentage": 0.416667,
+      "points_for": 1469.9,
+      "points_against": 1435.64,
       "streak": {
-        "type": "loss",
+        "type": "win",
         "value": 1
       },
       "playoff_seed": null
     },
     {
       "rank": 10,
-      "team_key": "470.l.26455.t.4",
-      "team_id": 4,
-      "team_name": "Buffalo Bravados",
-      "wins": 4,
+      "team_key": "470.l.26455.t.12",
+      "team_id": 12,
+      "team_name": "Vegas Vandals",
+      "wins": 5,
       "losses": 7,
       "ties": 0,
-      "winning_percentage": 0.363636,
-      "points_for": 1349.56,
-      "points_against": 1342.34,
+      "winning_percentage": 0.416667,
+      "points_for": 1206.44,
+      "points_against": 1212.88,
       "streak": {
-        "type": "loss",
-        "value": 1
+        "type": "win",
+        "value": 2
       },
       "playoff_seed": null
     },
     {
       "rank": 11,
-      "team_key": "470.l.26455.t.12",
-      "team_id": 12,
-      "team_name": "Vegas Vandals",
+      "team_key": "470.l.26455.t.1",
+      "team_id": 1,
+      "team_name": "Van Cortlant Rangers",
       "wins": 4,
       "losses": 7,
-      "ties": 0,
-      "winning_percentage": 0.363636,
-      "points_for": 1063.5,
-      "points_against": 1103.26,
+      "ties": 1,
+      "winning_percentage": 0.375,
+      "points_for": 1332.46,
+      "points_against": 1338.86,
       "streak": {
-        "type": "win",
-        "value": 1
+        "type": "loss",
+        "value": 2
       },
       "playoff_seed": null
     },
@@ -194,13 +194,13 @@
       "team_id": 10,
       "team_name": "The Baseball Furies",
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
-      "winning_percentage": 0.272727,
-      "points_for": 1152.34,
-      "points_against": 1297.98,
+      "winning_percentage": 0.25,
+      "points_for": 1272.38,
+      "points_against": 1440.62,
       "streak": {
-        "type": "win",
+        "type": "loss",
         "value": 1
       },
       "playoff_seed": null

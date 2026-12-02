@@ -1,36 +1,18 @@
 {
   "schema_version": 1,
   "season": 2026,
-  "week": 12,
-  "generated_at": "2026-12-01T06:40:49Z",
+  "week": 13,
+  "generated_at": "2026-12-02T03:38:33Z",
   "coverage_status": "ready",
   "items": [
     {
-      "headline_id": "record:2026-w12-ayahuasca-rush--vegas-vandals:vegas-vandals:weekly-score:record-watch",
-      "category": "Record Watch",
-      "headline": "Record Watch",
-      "detail": "Vegas Vandals is 19.26 points from the verified Top-25 cutoff.",
-      "week": 12,
-      "source": "normalized_yahoo_and_verified_history",
-      "path": "/records/"
-    },
-    {
-      "headline_id": "record:2026-w12-baseball-furies--maine-moose:maine-moose:weekly-score:record-watch",
-      "category": "Record Watch",
-      "headline": "Record Watch",
-      "detail": "Maine Moose is 19.56 points from the verified Top-25 cutoff.",
-      "week": 12,
-      "source": "normalized_yahoo_and_verified_history",
-      "path": "/records/"
-    },
-    {
-      "headline_id": "week-12:high-score",
-      "category": "Week in Review",
-      "headline": "Vegas Vandals leads Week 12 scoring",
-      "detail": "The week's current high is 142.94 points.",
-      "week": 12,
+      "headline_id": "week-13:slate",
+      "category": "League Wire",
+      "headline": "Week 13 slate is set",
+      "detail": "Ayahuasca Rush meets Chris's Crazy Team in the featured matchup.",
+      "week": 13,
       "source": "normalized_yahoo",
-      "path": "/2026/week/12/"
+      "path": "/2026/week/13/"
     }
   ]
 }

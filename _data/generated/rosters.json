@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "week": 12,
+  "week": 13,
   "teams": [
     {
       "team_key": "470.l.26455.t.1",
@@ -151,8 +151,8 @@
           "status": null
         },
         {
-          "player_key": "470.p.41922",
-          "player_name": "Cam Skattebo",
+          "player_key": "470.p.31856",
+          "player_name": "Josh Jacobs",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "RB",
@@ -191,6 +191,14 @@
           "status": null
         },
         {
+          "player_key": "470.p.41922",
+          "player_name": "Cam Skattebo",
+          "nfl_team": null,
+          "primary_position": null,
+          "selected_position": "BN",
+          "status": null
+        },
+        {
           "player_key": "470.p.40915",
           "player_name": "Adonai Mitchell",
           "nfl_team": null,
@@ -215,24 +223,8 @@
           "status": null
         },
         {
-          "player_key": "470.p.41825",
-          "player_name": "Tyler Shough",
-          "nfl_team": null,
-          "primary_position": null,
-          "selected_position": "BN",
-          "status": null
-        },
-        {
           "player_key": "470.p.40102",
           "player_name": "Tucker Kraft",
-          "nfl_team": null,
-          "primary_position": null,
-          "selected_position": "BN",
-          "status": null
-        },
-        {
-          "player_key": "470.p.31856",
-          "player_name": "Josh Jacobs",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "BN",
@@ -252,14 +244,6 @@
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "K",
-          "status": null
-        },
-        {
-          "player_key": null,
-          "player_name": "Jacksonville",
-          "nfl_team": null,
-          "primary_position": null,
-          "selected_position": "DEF",
           "status": null
         }
       ]
@@ -429,16 +413,16 @@
           "status": null
         },
         {
-          "player_key": "470.p.41087",
-          "player_name": "Ryan Flournoy",
+          "player_key": "470.p.42646",
+          "player_name": "KC Concepcion Jr.",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "WR",
           "status": null
         },
         {
-          "player_key": "470.p.42646",
-          "player_name": "KC Concepcion Jr.",
+          "player_key": "470.p.33398",
+          "player_name": "DeVonta Smith",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "WR",
@@ -469,8 +453,8 @@
           "status": null
         },
         {
-          "player_key": "470.p.28592",
-          "player_name": "Darren Waller",
+          "player_key": "470.p.41087",
+          "player_name": "Ryan Flournoy",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "BN",
@@ -498,14 +482,6 @@
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "BN",
-          "status": null
-        },
-        {
-          "player_key": "470.p.33398",
-          "player_name": "DeVonta Smith",
-          "nfl_team": null,
-          "primary_position": null,
-          "selected_position": "IR",
           "status": null
         },
         {
@@ -699,16 +675,16 @@
           "status": null
         },
         {
-          "player_key": "470.p.40039",
-          "player_name": "Zay Flowers",
+          "player_key": "470.p.32692",
+          "player_name": "Justin Jefferson",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "WR",
           "status": null
         },
         {
-          "player_key": "470.p.32692",
-          "player_name": "Justin Jefferson",
+          "player_key": "470.p.42661",
+          "player_name": "Denzel Boston",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "WR",
@@ -731,6 +707,14 @@
           "status": null
         },
         {
+          "player_key": "470.p.40039",
+          "player_name": "Zay Flowers",
+          "nfl_team": null,
+          "primary_position": null,
+          "selected_position": "BN",
+          "status": null
+        },
+        {
           "player_key": "470.p.40114",
           "player_name": "Tre Tucker",
           "nfl_team": null,
@@ -741,14 +725,6 @@
         {
           "player_key": "470.p.40029",
           "player_name": "Bryce Young",
-          "nfl_team": null,
-          "primary_position": null,
-          "selected_position": "BN",
-          "status": null
-        },
-        {
-          "player_key": "470.p.42661",
-          "player_name": "Denzel Boston",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "BN",
@@ -945,8 +921,8 @@
       "team_name": "New Jersey Giants",
       "players": [
         {
-          "player_key": "470.p.30125",
-          "player_name": "Deshaun Watson",
+          "player_key": "470.p.40875",
+          "player_name": "Bo Nix",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "QB",
@@ -985,8 +961,8 @@
           "status": null
         },
         {
-          "player_key": "470.p.41795",
-          "player_name": "Colston Loveland",
+          "player_key": "470.p.33443",
+          "player_name": "Pat Freiermuth",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "TE",
@@ -1001,8 +977,16 @@
           "status": null
         },
         {
-          "player_key": "470.p.40875",
-          "player_name": "Bo Nix",
+          "player_key": "470.p.41795",
+          "player_name": "Colston Loveland",
+          "nfl_team": null,
+          "primary_position": null,
+          "selected_position": "BN",
+          "status": null
+        },
+        {
+          "player_key": "470.p.30125",
+          "player_name": "Deshaun Watson",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "BN",
@@ -1011,14 +995,6 @@
         {
           "player_key": "470.p.34047",
           "player_name": "Rachaad White",
-          "nfl_team": null,
-          "primary_position": null,
-          "selected_position": "BN",
-          "status": null
-        },
-        {
-          "player_key": "470.p.33443",
-          "player_name": "Pat Freiermuth",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "BN",
@@ -1058,7 +1034,7 @@
         },
         {
           "player_key": null,
-          "player_name": "Giants",
+          "player_name": "New York",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "DEF",
@@ -1066,7 +1042,7 @@
         },
         {
           "player_key": null,
-          "player_name": "Rams",
+          "player_name": "Los Angeles",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "BN",
@@ -1088,16 +1064,16 @@
           "status": null
         },
         {
-          "player_key": "470.p.40231",
-          "player_name": "Chris Rodriguez Jr.",
+          "player_key": "470.p.42654",
+          "player_name": "Jadarian Price",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "RB",
           "status": null
         },
         {
-          "player_key": "470.p.42654",
-          "player_name": "Jadarian Price",
+          "player_key": "470.p.33996",
+          "player_name": "Kenneth Walker III",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "RB",
@@ -1112,6 +1088,14 @@
           "status": null
         },
         {
+          "player_key": "470.p.41808",
+          "player_name": "Matthew Golden",
+          "nfl_team": null,
+          "primary_position": null,
+          "selected_position": "WR",
+          "status": null
+        },
+        {
           "player_key": "470.p.30259",
           "player_name": "George Kittle",
           "nfl_team": null,
@@ -1120,11 +1104,19 @@
           "status": null
         },
         {
-          "player_key": "470.p.41808",
-          "player_name": "Matthew Golden",
+          "player_key": "470.p.42642",
+          "player_name": "Makai Lemon",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "W/R/T",
+          "status": null
+        },
+        {
+          "player_key": "470.p.40231",
+          "player_name": "Chris Rodriguez Jr.",
+          "nfl_team": null,
+          "primary_position": null,
+          "selected_position": "BN",
           "status": null
         },
         {
@@ -1152,14 +1144,6 @@
           "status": null
         },
         {
-          "player_key": "470.p.33996",
-          "player_name": "Kenneth Walker III",
-          "nfl_team": null,
-          "primary_position": null,
-          "selected_position": "BN",
-          "status": null
-        },
-        {
           "player_key": "470.p.33389",
           "player_name": "Trevor Lawrence",
           "nfl_team": null,
@@ -1170,14 +1154,6 @@
         {
           "player_key": "470.p.29235",
           "player_name": "Jared Goff",
-          "nfl_team": null,
-          "primary_position": null,
-          "selected_position": "BN",
-          "status": null
-        },
-        {
-          "player_key": "470.p.42642",
-          "player_name": "Makai Lemon",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "BN",
@@ -1215,16 +1191,16 @@
           "status": null
         },
         {
-          "player_key": "470.p.32711",
-          "player_name": "Jonathan Taylor",
+          "player_key": "470.p.33413",
+          "player_name": "Travis Etienne Jr.",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "RB",
           "status": null
         },
         {
-          "player_key": "470.p.33413",
-          "player_name": "Travis Etienne Jr.",
+          "player_key": "470.p.40962",
+          "player_name": "Blake Corum",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "RB",
@@ -1255,24 +1231,24 @@
           "status": null
         },
         {
-          "player_key": "470.p.40962",
-          "player_name": "Blake Corum",
+          "player_key": "470.p.41293",
+          "player_name": "Jalen Coker",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "W/R/T",
           "status": null
         },
         {
-          "player_key": "470.p.42744",
-          "player_name": "Mike Washington Jr.",
+          "player_key": "470.p.32711",
+          "player_name": "Jonathan Taylor",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "BN",
           "status": null
         },
         {
-          "player_key": "470.p.41293",
-          "player_name": "Jalen Coker",
+          "player_key": "470.p.42744",
+          "player_name": "Mike Washington Jr.",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "BN",
