@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "season": 2026,
-  "generated_at": "2026-12-02T03:38:33Z",
+  "generated_at": "2026-12-03T03:11:10Z",
   "data_status": "ready",
   "freshness": {
     "status": "current",
-    "source_updated_at": "2026-12-02T03:38:33Z",
+    "source_updated_at": "2026-12-03T03:11:10Z",
     "label": "Updated from Yahoo"
   },
   "source": {
@@ -46,7 +46,7 @@
     "end_date": null,
     "is_finished": false,
     "league_logo_url": null,
-    "source_update_timestamp": "2026-12-02T03:38:33Z"
+    "source_update_timestamp": "2026-12-03T03:11:10Z"
   },
   "standings": [
     {
@@ -362,7 +362,7 @@
           "team_id": 2,
           "record": "6-6-0",
           "score": 0.0,
-          "projected_score": 81.53,
+          "projected_score": 104.0,
           "roster": [
             {
               "player_key": "470.p.30123",
@@ -389,16 +389,16 @@
               "status": null
             },
             {
-              "player_key": "470.p.42697",
-              "player_name": "Caleb Douglas",
+              "player_key": "470.p.32231",
+              "player_name": "Jakobi Meyers",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "WR",
               "status": null
             },
             {
-              "player_key": "470.p.32231",
-              "player_name": "Jakobi Meyers",
+              "player_key": "470.p.31896",
+              "player_name": "DK Metcalf",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "WR",
@@ -421,6 +421,14 @@
               "status": null
             },
             {
+              "player_key": "470.p.42697",
+              "player_name": "Caleb Douglas",
+              "nfl_team": null,
+              "primary_position": null,
+              "selected_position": "BN",
+              "status": null
+            },
+            {
               "player_key": "470.p.41922",
               "player_name": "Cam Skattebo",
               "nfl_team": null,
@@ -431,14 +439,6 @@
             {
               "player_key": "470.p.40915",
               "player_name": "Adonai Mitchell",
-              "nfl_team": null,
-              "primary_position": null,
-              "selected_position": "BN",
-              "status": null
-            },
-            {
-              "player_key": "470.p.31896",
-              "player_name": "DK Metcalf",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "BN",
@@ -461,6 +461,14 @@
               "status": null
             },
             {
+              "player_key": "470.p.32695",
+              "player_name": "Brandon Aiyuk",
+              "nfl_team": null,
+              "primary_position": null,
+              "selected_position": "BN",
+              "status": null
+            },
+            {
               "player_key": "470.p.31883",
               "player_name": "A.J. Brown",
               "nfl_team": null,
@@ -469,11 +477,19 @@
               "status": null
             },
             {
-              "player_key": "470.p.41499",
-              "player_name": "Spencer Shrader",
+              "player_key": "470.p.43370",
+              "player_name": "Drew Stevens",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "K",
+              "status": null
+            },
+            {
+              "player_key": null,
+              "player_name": "Eagles",
+              "nfl_team": null,
+              "primary_position": null,
+              "selected_position": "DEF",
               "status": null
             }
           ]
@@ -491,7 +507,7 @@
           "team_id": 12,
           "record": "5-7-0",
           "score": 0.0,
-          "projected_score": 113.11,
+          "projected_score": 113.29,
           "roster": [
             {
               "player_key": "470.p.25812",
@@ -607,7 +623,7 @@
             },
             {
               "player_key": null,
-              "player_name": "Bengals",
+              "player_name": "Cincinnati",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "DEF",
@@ -683,7 +699,7 @@
           "team_id": 3,
           "record": "7-5-0",
           "score": 0.0,
-          "projected_score": 82.81,
+          "projected_score": 83.39,
           "roster": [
             {
               "player_key": "470.p.41786",
@@ -828,27 +844,27 @@
           "team_id": 5,
           "record": "6-6-0",
           "score": 0.0,
-          "projected_score": 81.53,
+          "projected_score": 108.7,
           "roster": [
             {
-              "player_key": "470.p.42623",
-              "player_name": "Fernando Mendoza",
+              "player_key": "470.p.40889",
+              "player_name": "Michael Penix Jr.",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "QB",
               "status": null
             },
             {
-              "player_key": "470.p.29279",
-              "player_name": "Derrick Henry",
+              "player_key": "470.p.31960",
+              "player_name": "Tony Pollard",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "RB",
               "status": null
             },
             {
-              "player_key": "470.p.31960",
-              "player_name": "Tony Pollard",
+              "player_key": "470.p.41821",
+              "player_name": "Quinshon Judkins",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "RB",
@@ -871,32 +887,40 @@
               "status": null
             },
             {
-              "player_key": "470.p.40078",
-              "player_name": "Brenton Strange",
+              "player_key": "470.p.41001",
+              "player_name": "AJ Barner",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "TE",
               "status": null
             },
             {
-              "player_key": "470.p.41821",
-              "player_name": "Quinshon Judkins",
+              "player_key": "470.p.40084",
+              "player_name": "Rashee Rice",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "W/R/T",
               "status": null
             },
             {
-              "player_key": "470.p.40889",
-              "player_name": "Michael Penix Jr.",
+              "player_key": "470.p.40078",
+              "player_name": "Brenton Strange",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "BN",
               "status": null
             },
             {
-              "player_key": "470.p.40084",
-              "player_name": "Rashee Rice",
+              "player_key": "470.p.29279",
+              "player_name": "Derrick Henry",
+              "nfl_team": null,
+              "primary_position": null,
+              "selected_position": "BN",
+              "status": null
+            },
+            {
+              "player_key": "470.p.42623",
+              "player_name": "Fernando Mendoza",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "BN",
@@ -913,14 +937,6 @@
             {
               "player_key": "470.p.31010",
               "player_name": "Courtland Sutton",
-              "nfl_team": null,
-              "primary_position": null,
-              "selected_position": "BN",
-              "status": null
-            },
-            {
-              "player_key": "470.p.40877",
-              "player_name": "Xavier Worthy",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "BN",
@@ -1028,7 +1044,7 @@
           "team_id": 1,
           "record": "4-7-1",
           "score": 0.0,
-          "projected_score": 72.13,
+          "projected_score": 71.8,
           "roster": [
             {
               "player_key": "470.p.9265",
@@ -1165,7 +1181,7 @@
           "team_id": 10,
           "record": "3-9-0",
           "score": 0.0,
-          "projected_score": 92.78,
+          "projected_score": 90.49,
           "roster": [
             {
               "player_key": "470.p.30973",
@@ -1357,7 +1373,7 @@
           "team_id": 4,
           "record": "5-7-0",
           "score": 0.0,
-          "projected_score": 123.38,
+          "projected_score": 124.4,
           "roster": [
             {
               "player_key": "470.p.30977",
@@ -1494,27 +1510,27 @@
           "team_id": 11,
           "record": "6-6-0",
           "score": 0.0,
-          "projected_score": 88.46,
+          "projected_score": 105.33,
           "roster": [
             {
-              "player_key": "470.p.29369",
-              "player_name": "Dak Prescott",
+              "player_key": "470.p.34218",
+              "player_name": "Brock Purdy",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "QB",
               "status": null
             },
             {
-              "player_key": "470.p.41791",
-              "player_name": "Ashton Jeanty",
+              "player_key": "470.p.42010",
+              "player_name": "Jacory Croskey-Merritt",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "RB",
               "status": null
             },
             {
-              "player_key": "470.p.33991",
-              "player_name": "Breece Hall",
+              "player_key": "470.p.30227",
+              "player_name": "Samaje Perine",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "RB",
@@ -1537,8 +1553,8 @@
               "status": null
             },
             {
-              "player_key": "470.p.34099",
-              "player_name": "Chig Okonkwo",
+              "player_key": "470.p.40048",
+              "player_name": "Dalton Kincaid",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "TE",
@@ -1553,8 +1569,32 @@
               "status": null
             },
             {
-              "player_key": "470.p.34218",
-              "player_name": "Brock Purdy",
+              "player_key": "470.p.33991",
+              "player_name": "Breece Hall",
+              "nfl_team": null,
+              "primary_position": null,
+              "selected_position": "BN",
+              "status": null
+            },
+            {
+              "player_key": "470.p.29369",
+              "player_name": "Dak Prescott",
+              "nfl_team": null,
+              "primary_position": null,
+              "selected_position": "BN",
+              "status": null
+            },
+            {
+              "player_key": "470.p.34099",
+              "player_name": "Chig Okonkwo",
+              "nfl_team": null,
+              "primary_position": null,
+              "selected_position": "BN",
+              "status": null
+            },
+            {
+              "player_key": "470.p.41791",
+              "player_name": "Ashton Jeanty",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "BN",
@@ -1577,22 +1617,6 @@
               "status": null
             },
             {
-              "player_key": "470.p.42010",
-              "player_name": "Jacory Croskey-Merritt",
-              "nfl_team": null,
-              "primary_position": null,
-              "selected_position": "BN",
-              "status": null
-            },
-            {
-              "player_key": "470.p.40048",
-              "player_name": "Dalton Kincaid",
-              "nfl_team": null,
-              "primary_position": null,
-              "selected_position": "IR",
-              "status": null
-            },
-            {
               "player_key": "470.p.41062",
               "player_name": "Cam Little",
               "nfl_team": null,
@@ -1602,18 +1626,10 @@
             },
             {
               "player_key": null,
-              "player_name": "Buccaneers",
-              "nfl_team": null,
-              "primary_position": null,
-              "selected_position": "DEF",
-              "status": null
-            },
-            {
-              "player_key": null,
               "player_name": "Steelers",
               "nfl_team": null,
               "primary_position": null,
-              "selected_position": "BN",
+              "selected_position": "DEF",
               "status": null
             }
           ]
@@ -1686,7 +1702,7 @@
           "team_id": 6,
           "record": "6-6-0",
           "score": 0.0,
-          "projected_score": 118.37,
+          "projected_score": 116.36,
           "roster": [
             {
               "player_key": "470.p.40896",
@@ -1831,7 +1847,7 @@
           "team_id": 9,
           "record": "9-3-0",
           "score": 0.0,
-          "projected_score": 123.87,
+          "projected_score": 123.49,
           "roster": [
             {
               "player_key": "470.p.32671",
@@ -2023,7 +2039,7 @@
           "team_id": 7,
           "record": "9-3-0",
           "score": 0.0,
-          "projected_score": 84.59,
+          "projected_score": 81.72,
           "roster": [
             {
               "player_key": "470.p.40030",
@@ -2168,11 +2184,11 @@
           "team_id": 8,
           "record": "5-6-1",
           "score": 0.0,
-          "projected_score": 113.16,
+          "projected_score": 114.52,
           "roster": [
             {
-              "player_key": "470.p.40875",
-              "player_name": "Bo Nix",
+              "player_key": "470.p.41060",
+              "player_name": "Joe Milton",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "QB",
@@ -2227,16 +2243,16 @@
               "status": null
             },
             {
-              "player_key": "470.p.41795",
-              "player_name": "Colston Loveland",
+              "player_key": "470.p.40875",
+              "player_name": "Bo Nix",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "BN",
               "status": null
             },
             {
-              "player_key": "470.p.30125",
-              "player_name": "Deshaun Watson",
+              "player_key": "470.p.41795",
+              "player_name": "Colston Loveland",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "BN",
@@ -2284,7 +2300,7 @@
             },
             {
               "player_key": null,
-              "player_name": "New York",
+              "player_name": "Lions",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "DEF",
@@ -2292,7 +2308,7 @@
             },
             {
               "player_key": null,
-              "player_name": "Los Angeles",
+              "player_name": "Rams",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "BN",
@@ -2347,7 +2363,7 @@
     }
   ],
   "featured_matchup": {
-    "matchup_id": "2026-w13-ayahuasca-rush--crazy-wazs-team",
+    "matchup_id": "2026-w13-greendale-human-beings--north-town-ninnyhammers",
     "week": 13,
     "status": "upcoming",
     "status_label": "Upcoming",
@@ -2357,127 +2373,135 @@
     "winner_franchise_id": null,
     "teams": [
       {
-        "franchise_id": "ayahuasca-rush",
-        "display_name": "Ayahuasca Rush",
-        "canonical_name": "Ayahuasca Rush",
-        "short_name": "Rush",
-        "path": "/teams/ayahuasca-rush/",
-        "identity_image": "/assets/img/franchises/ayahuasca-rush/helmet-2026.jpg",
-        "identity_alt": "Ayahuasca Rush green 3D football helmet with a leaf emblem",
-        "primary_color": "#2e7d32",
-        "team_key": "470.l.26455.t.3",
-        "team_id": 3,
-        "record": "7-5-0",
+        "franchise_id": "greendale-human-beings",
+        "display_name": "Greendale Human Beings",
+        "canonical_name": "Greendale Human Beings",
+        "short_name": "Human Beings",
+        "path": "/teams/greendale-human-beings/",
+        "identity_image": "/assets/img/franchises/greendale-human-beings/helmet-2026.png",
+        "identity_alt": "Greendale Human Beings blue 3D football helmet with the college emblem",
+        "primary_color": "#1e3a8a",
+        "team_key": "470.l.26455.t.6",
+        "team_id": 6,
+        "record": "6-6-0",
         "score": 0.0,
-        "projected_score": 82.81,
+        "projected_score": 116.36,
         "roster": [
           {
-            "player_key": "470.p.41786",
-            "player_name": "Cam Ward",
+            "player_key": "470.p.40896",
+            "player_name": "Jayden Daniels",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "QB",
             "status": null
           },
           {
-            "player_key": "470.p.33100",
-            "player_name": "Rico Dowdle",
+            "player_key": "470.p.41969",
+            "player_name": "Ollie Gordon II",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "RB",
             "status": null
           },
           {
-            "player_key": "470.p.33508",
-            "player_name": "Rhamondre Stevenson",
+            "player_key": "470.p.34447",
+            "player_name": "Jaylen Warren",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "RB",
             "status": null
           },
           {
-            "player_key": "470.p.33393",
-            "player_name": "Ja'Marr Chase",
+            "player_key": "470.p.32692",
+            "player_name": "Justin Jefferson",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "WR",
             "status": null
           },
           {
-            "player_key": "470.p.30994",
-            "player_name": "DJ Moore",
+            "player_key": "470.p.42661",
+            "player_name": "Denzel Boston",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "WR",
             "status": null
           },
           {
-            "player_key": "470.p.40065",
-            "player_name": "Michael Mayer",
+            "player_key": "470.p.34010",
+            "player_name": "Trey McBride",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "TE",
             "status": null
           },
           {
-            "player_key": "470.p.31056",
-            "player_name": "Mark Andrews",
+            "player_key": "470.p.40075",
+            "player_name": "Zach Charbonnet",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "W/R/T",
             "status": null
           },
           {
-            "player_key": "470.p.40878",
-            "player_name": "Brock Bowers",
+            "player_key": "470.p.40039",
+            "player_name": "Zay Flowers",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "BN",
             "status": null
           },
           {
-            "player_key": "470.p.33538",
-            "player_name": "Kenny Gainwell",
+            "player_key": "470.p.40114",
+            "player_name": "Tre Tucker",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "BN",
             "status": null
           },
           {
-            "player_key": "470.p.34120",
-            "player_name": "Kyren Williams",
+            "player_key": "470.p.40029",
+            "player_name": "Bryce Young",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "BN",
             "status": null
           },
           {
-            "player_key": "470.p.32696",
-            "player_name": "Jordan Love",
+            "player_key": "470.p.41845",
+            "player_name": "RJ Harvey",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "BN",
             "status": null
           },
           {
-            "player_key": "470.p.26699",
-            "player_name": "Keenan Allen",
+            "player_key": "470.p.32704",
+            "player_name": "Michael Pittman Jr.",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "BN",
             "status": null
           },
           {
-            "player_key": "470.p.31002",
-            "player_name": "Lamar Jackson",
+            "player_key": "470.p.42706",
+            "player_name": "Ted Hurst III",
+            "nfl_team": null,
+            "primary_position": null,
+            "selected_position": "BN",
+            "status": null
+          },
+          {
+            "player_key": "470.p.34008",
+            "player_name": "Alec Pierce",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "IR",
             "status": null
           },
           {
-            "player_key": "470.p.40819",
-            "player_name": "Brandon Aubrey",
+            "player_key": "470.p.33537",
+            "player_name": "Evan McPherson",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "K",
@@ -2485,152 +2509,136 @@
           },
           {
             "player_key": null,
-            "player_name": "Chargers",
+            "player_name": "Commanders",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "DEF",
-            "status": null
-          },
-          {
-            "player_key": null,
-            "player_name": "Seahawks",
-            "nfl_team": null,
-            "primary_position": null,
-            "selected_position": "BN",
             "status": null
           }
         ]
       },
       {
-        "franchise_id": "crazy-wazs-team",
-        "display_name": "Chris's Crazy Team",
-        "canonical_name": "Crazy Waz's Team",
-        "short_name": "Crazy Waz",
-        "path": "/teams/crazy-wazs-team/",
-        "identity_image": "/assets/img/franchises/crazy-wazs-team/helmet-2026.png",
-        "identity_alt": "Crazy Waz's Team commissioner-approved 3D football helmet",
-        "primary_color": "#15803d",
-        "team_key": "470.l.26455.t.5",
-        "team_id": 5,
-        "record": "6-6-0",
+        "franchise_id": "north-town-ninnyhammers",
+        "display_name": "North town Ninnyhammers",
+        "canonical_name": "North Town Ninnyhammers",
+        "short_name": "Ninnyhammers",
+        "path": "/teams/north-town-ninnyhammers/",
+        "identity_image": "/assets/img/franchises/north-town-ninnyhammers/helmet-2026.png",
+        "identity_alt": "North Town Ninnyhammers commissioner-approved 3D football helmet",
+        "primary_color": "#dc2626",
+        "team_key": "470.l.26455.t.9",
+        "team_id": 9,
+        "record": "9-3-0",
         "score": 0.0,
-        "projected_score": 81.53,
+        "projected_score": 123.49,
         "roster": [
           {
-            "player_key": "470.p.42623",
-            "player_name": "Fernando Mendoza",
+            "player_key": "470.p.32671",
+            "player_name": "Joe Burrow",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "QB",
             "status": null
           },
           {
-            "player_key": "470.p.29279",
-            "player_name": "Derrick Henry",
+            "player_key": "470.p.42654",
+            "player_name": "Jadarian Price",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "RB",
             "status": null
           },
           {
-            "player_key": "470.p.31960",
-            "player_name": "Tony Pollard",
+            "player_key": "470.p.33996",
+            "player_name": "Kenneth Walker III",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "RB",
             "status": null
           },
           {
-            "player_key": "470.p.41793",
-            "player_name": "Tetairoa McMillan",
+            "player_key": "470.p.40041",
+            "player_name": "Jaxon Smith-Njigba",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "WR",
             "status": null
           },
           {
-            "player_key": "470.p.33500",
-            "player_name": "Amon-Ra St. Brown",
+            "player_key": "470.p.41808",
+            "player_name": "Matthew Golden",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "WR",
             "status": null
           },
           {
-            "player_key": "470.p.40078",
-            "player_name": "Brenton Strange",
+            "player_key": "470.p.30259",
+            "player_name": "George Kittle",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "TE",
             "status": null
           },
           {
-            "player_key": "470.p.41821",
-            "player_name": "Quinshon Judkins",
+            "player_key": "470.p.42642",
+            "player_name": "Makai Lemon",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "W/R/T",
             "status": null
           },
           {
-            "player_key": "470.p.40889",
-            "player_name": "Michael Penix Jr.",
+            "player_key": "470.p.40231",
+            "player_name": "Chris Rodriguez Jr.",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "BN",
             "status": null
           },
           {
-            "player_key": "470.p.40084",
-            "player_name": "Rashee Rice",
+            "player_key": "470.p.32703",
+            "player_name": "Tee Higgins",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "BN",
             "status": null
           },
           {
-            "player_key": "470.p.30295",
-            "player_name": "Aaron Jones Sr.",
+            "player_key": "470.p.34095",
+            "player_name": "Isaiah Likely",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "BN",
             "status": null
           },
           {
-            "player_key": "470.p.31010",
-            "player_name": "Courtland Sutton",
+            "player_key": "470.p.33394",
+            "player_name": "Jaylen Waddle",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "BN",
             "status": null
           },
           {
-            "player_key": "470.p.40877",
-            "player_name": "Xavier Worthy",
+            "player_key": "470.p.33389",
+            "player_name": "Trevor Lawrence",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "BN",
             "status": null
           },
           {
-            "player_key": "470.p.34104",
-            "player_name": "Khalil Shakir",
+            "player_key": "470.p.29235",
+            "player_name": "Jared Goff",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "BN",
             "status": null
           },
           {
-            "player_key": "470.p.32723",
-            "player_name": "Jalen Hurts",
-            "nfl_team": null,
-            "primary_position": null,
-            "selected_position": "IR",
-            "status": null
-          },
-          {
-            "player_key": "470.p.32858",
-            "player_name": "Tyler Bass",
+            "player_key": "470.p.31482",
+            "player_name": "Eddy Pineiro",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "K",
@@ -2638,7 +2646,7 @@
           },
           {
             "player_key": null,
-            "player_name": "Browns",
+            "player_name": "Vikings",
             "nfl_team": null,
             "primary_position": null,
             "selected_position": "DEF",
@@ -2648,46 +2656,46 @@
       }
     ],
     "historical_context": {
-      "series_path": "/head-to-head/?a=ayahuasca-rush&b=crazy-wazs-team",
-      "meetings": 7,
-      "wins_a": 4,
-      "wins_b": 3,
+      "series_path": "/head-to-head/?a=greendale-human-beings&b=north-town-ninnyhammers",
+      "meetings": 4,
+      "wins_a": 2,
+      "wins_b": 2,
       "ties": 0,
-      "franchise_a_id": "ayahuasca-rush",
+      "franchise_a_id": "greendale-human-beings",
       "most_recent_meeting": {
-        "matchup_id": "2025-w13-03-05",
+        "matchup_id": "2025-w09-06-08",
         "season": 2025,
-        "week": 13,
+        "week": 9,
         "game_type": "regular_season",
         "playoff_round": null,
         "tie": false,
         "team_a": {
-          "franchise_id": "ayahuasca-rush",
-          "display_name": "Ayahuasca Rush",
-          "path": "/teams/ayahuasca-rush/",
-          "score": 97.08
+          "franchise_id": "greendale-human-beings",
+          "display_name": "Greendale Human Beings",
+          "path": "/teams/greendale-human-beings/",
+          "score": 112.8
         },
         "team_b": {
-          "franchise_id": "crazy-wazs-team",
-          "display_name": "Crazy Waz's Team",
-          "path": "/teams/crazy-wazs-team/",
-          "score": 89.64
+          "franchise_id": "north-town-ninnyhammers",
+          "display_name": "North Town Ninnyhammers",
+          "path": "/teams/north-town-ninnyhammers/",
+          "score": 99.12
         },
         "winner": {
-          "franchise_id": "ayahuasca-rush",
-          "display_name": "Ayahuasca Rush"
+          "franchise_id": "greendale-human-beings",
+          "display_name": "Greendale Human Beings"
         },
-        "margin": 7.44,
-        "combined_score": 186.72
+        "margin": 13.68,
+        "combined_score": 211.92
       },
       "current_series_streak": {
-        "franchise_id": "ayahuasca-rush",
-        "wins": 2,
-        "against_franchise_id": "crazy-wazs-team",
+        "franchise_id": "greendale-human-beings",
+        "wins": 1,
+        "against_franchise_id": "north-town-ninnyhammers",
         "start_season": 2025,
-        "start_week": 2,
+        "start_week": 9,
         "end_season": 2025,
-        "end_week": 13
+        "end_week": 9
       }
     }
   },
@@ -2698,7 +2706,7 @@
       "headline_id": "week-13:slate",
       "category": "League Wire",
       "headline": "Week 13 slate is set",
-      "detail": "Ayahuasca Rush meets Chris's Crazy Team in the featured matchup.",
+      "detail": "Greendale Human Beings meets North town Ninnyhammers in the featured matchup.",
       "week": 13,
       "source": "normalized_yahoo",
       "path": "/2026/week/13/"
