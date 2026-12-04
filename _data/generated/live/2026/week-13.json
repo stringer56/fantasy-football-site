@@ -2,11 +2,11 @@
   "schema_version": 1,
   "season": 2026,
   "week": 13,
-  "generated_at": "2026-12-03T03:11:10Z",
+  "generated_at": "2026-12-04T04:21:41Z",
   "data_status": "ready",
   "freshness": {
     "status": "current",
-    "source_updated_at": "2026-12-03T03:11:10Z",
+    "source_updated_at": "2026-12-04T04:21:41Z",
     "label": "Updated from Yahoo"
   },
   "standings": [
@@ -303,8 +303,8 @@
     {
       "matchup_id": "2026-w13-albany-kneelers--vegas-vandals",
       "week": 13,
-      "status": "upcoming",
-      "status_label": "Upcoming",
+      "status": "live",
+      "status_label": "In Progress",
       "is_playoffs": false,
       "is_consolation": false,
       "is_tied": false,
@@ -322,8 +322,8 @@
           "team_key": "470.l.26455.t.2",
           "team_id": 2,
           "record": "6-6-0",
-          "score": 0.0,
-          "projected_score": 104.0,
+          "score": 24.9,
+          "projected_score": 92.31,
           "roster": [
             {
               "player_key": "470.p.30123",
@@ -358,8 +358,8 @@
               "status": null
             },
             {
-              "player_key": "470.p.31896",
-              "player_name": "DK Metcalf",
+              "player_key": "470.p.42035",
+              "player_name": "Konata Mumpfield",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "WR",
@@ -382,6 +382,14 @@
               "status": null
             },
             {
+              "player_key": "470.p.31896",
+              "player_name": "DK Metcalf",
+              "nfl_team": null,
+              "primary_position": null,
+              "selected_position": "BN",
+              "status": null
+            },
+            {
               "player_key": "470.p.42697",
               "player_name": "Caleb Douglas",
               "nfl_team": null,
@@ -392,14 +400,6 @@
             {
               "player_key": "470.p.41922",
               "player_name": "Cam Skattebo",
-              "nfl_team": null,
-              "primary_position": null,
-              "selected_position": "BN",
-              "status": null
-            },
-            {
-              "player_key": "470.p.40915",
-              "player_name": "Adonai Mitchell",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "BN",
@@ -468,7 +468,7 @@
           "team_id": 12,
           "record": "5-7-0",
           "score": 0.0,
-          "projected_score": 113.29,
+          "projected_score": 113.05,
           "roster": [
             {
               "player_key": "470.p.25812",
@@ -584,7 +584,7 @@
             },
             {
               "player_key": null,
-              "player_name": "Cincinnati",
+              "player_name": "Bengals",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "DEF",
@@ -640,8 +640,8 @@
     {
       "matchup_id": "2026-w13-ayahuasca-rush--crazy-wazs-team",
       "week": 13,
-      "status": "upcoming",
-      "status_label": "Upcoming",
+      "status": "live",
+      "status_label": "In Progress",
       "is_playoffs": false,
       "is_consolation": false,
       "is_tied": false,
@@ -660,11 +660,11 @@
           "team_id": 3,
           "record": "7-5-0",
           "score": 0.0,
-          "projected_score": 83.39,
+          "projected_score": 93.32,
           "roster": [
             {
-              "player_key": "470.p.41786",
-              "player_name": "Cam Ward",
+              "player_key": "470.p.32696",
+              "player_name": "Jordan Love",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "QB",
@@ -711,11 +711,27 @@
               "status": null
             },
             {
+              "player_key": "470.p.26699",
+              "player_name": "Keenan Allen",
+              "nfl_team": null,
+              "primary_position": null,
+              "selected_position": "W/R/T",
+              "status": null
+            },
+            {
               "player_key": "470.p.31056",
               "player_name": "Mark Andrews",
               "nfl_team": null,
               "primary_position": null,
-              "selected_position": "W/R/T",
+              "selected_position": "BN",
+              "status": null
+            },
+            {
+              "player_key": "470.p.41786",
+              "player_name": "Cam Ward",
+              "nfl_team": null,
+              "primary_position": null,
+              "selected_position": "BN",
               "status": null
             },
             {
@@ -743,22 +759,6 @@
               "status": null
             },
             {
-              "player_key": "470.p.32696",
-              "player_name": "Jordan Love",
-              "nfl_team": null,
-              "primary_position": null,
-              "selected_position": "BN",
-              "status": null
-            },
-            {
-              "player_key": "470.p.26699",
-              "player_name": "Keenan Allen",
-              "nfl_team": null,
-              "primary_position": null,
-              "selected_position": "BN",
-              "status": null
-            },
-            {
               "player_key": "470.p.31002",
               "player_name": "Lamar Jackson",
               "nfl_team": null,
@@ -776,7 +776,7 @@
             },
             {
               "player_key": null,
-              "player_name": "Chargers",
+              "player_name": "Seahawks",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "DEF",
@@ -784,7 +784,7 @@
             },
             {
               "player_key": null,
-              "player_name": "Seahawks",
+              "player_name": "Chargers",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "BN",
@@ -804,8 +804,8 @@
           "team_key": "470.l.26455.t.5",
           "team_id": 5,
           "record": "6-6-0",
-          "score": 0.0,
-          "projected_score": 108.7,
+          "score": 7.2,
+          "projected_score": 105.88,
           "roster": [
             {
               "player_key": "470.p.40889",
@@ -985,8 +985,8 @@
     {
       "matchup_id": "2026-w13-baseball-furies--van-cortlant-rangers",
       "week": 13,
-      "status": "upcoming",
-      "status_label": "Upcoming",
+      "status": "live",
+      "status_label": "In Progress",
       "is_playoffs": false,
       "is_consolation": false,
       "is_tied": false,
@@ -1004,8 +1004,8 @@
           "team_key": "470.l.26455.t.1",
           "team_id": 1,
           "record": "4-7-1",
-          "score": 0.0,
-          "projected_score": 71.8,
+          "score": 28.74,
+          "projected_score": 84.82,
           "roster": [
             {
               "player_key": "470.p.9265",
@@ -1032,16 +1032,16 @@
               "status": null
             },
             {
-              "player_key": "470.p.33965",
-              "player_name": "Garrett Wilson",
+              "player_key": "470.p.42630",
+              "player_name": "Jordyn Tyson",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "WR",
               "status": null
             },
             {
-              "player_key": "470.p.42693",
-              "player_name": "Antonio Williams",
+              "player_key": "470.p.40908",
+              "player_name": "Ladd McConkey",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "WR",
@@ -1064,8 +1064,16 @@
               "status": null
             },
             {
-              "player_key": "470.p.42630",
-              "player_name": "Jordyn Tyson",
+              "player_key": "470.p.42693",
+              "player_name": "Antonio Williams",
+              "nfl_team": null,
+              "primary_position": null,
+              "selected_position": "BN",
+              "status": null
+            },
+            {
+              "player_key": "470.p.33965",
+              "player_name": "Garrett Wilson",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "BN",
@@ -1074,14 +1082,6 @@
             {
               "player_key": "470.p.41058",
               "player_name": "Malik Washington",
-              "nfl_team": null,
-              "primary_position": null,
-              "selected_position": "BN",
-              "status": null
-            },
-            {
-              "player_key": "470.p.40908",
-              "player_name": "Ladd McConkey",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "BN",
@@ -1141,8 +1141,8 @@
           "team_key": "470.l.26455.t.10",
           "team_id": 10,
           "record": "3-9-0",
-          "score": 0.0,
-          "projected_score": 90.49,
+          "score": 14.0,
+          "projected_score": 91.32,
           "roster": [
             {
               "player_key": "470.p.30973",
@@ -1314,8 +1314,8 @@
     {
       "matchup_id": "2026-w13-buffalo-bravado--turnbull-acs",
       "week": 13,
-      "status": "upcoming",
-      "status_label": "Upcoming",
+      "status": "live",
+      "status_label": "In Progress",
       "is_playoffs": false,
       "is_consolation": false,
       "is_tied": false,
@@ -1334,7 +1334,7 @@
           "team_id": 4,
           "record": "5-7-0",
           "score": 0.0,
-          "projected_score": 124.4,
+          "projected_score": 125.02,
           "roster": [
             {
               "player_key": "470.p.30977",
@@ -1471,7 +1471,7 @@
           "team_id": 11,
           "record": "6-6-0",
           "score": 0.0,
-          "projected_score": 105.33,
+          "projected_score": 105.02,
           "roster": [
             {
               "player_key": "470.p.34218",
@@ -1643,8 +1643,8 @@
     {
       "matchup_id": "2026-w13-greendale-human-beings--north-town-ninnyhammers",
       "week": 13,
-      "status": "upcoming",
-      "status_label": "Upcoming",
+      "status": "live",
+      "status_label": "In Progress",
       "is_playoffs": false,
       "is_consolation": false,
       "is_tied": false,
@@ -1663,7 +1663,7 @@
           "team_id": 6,
           "record": "6-6-0",
           "score": 0.0,
-          "projected_score": 116.36,
+          "projected_score": 118.77,
           "roster": [
             {
               "player_key": "470.p.40896",
@@ -1698,8 +1698,8 @@
               "status": null
             },
             {
-              "player_key": "470.p.42661",
-              "player_name": "Denzel Boston",
+              "player_key": "470.p.42696",
+              "player_name": "Malachi Fields",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "WR",
@@ -1719,6 +1719,14 @@
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "W/R/T",
+              "status": null
+            },
+            {
+              "player_key": "470.p.42661",
+              "player_name": "Denzel Boston",
+              "nfl_team": null,
+              "primary_position": null,
+              "selected_position": "BN",
               "status": null
             },
             {
@@ -1762,14 +1770,6 @@
               "status": null
             },
             {
-              "player_key": "470.p.42706",
-              "player_name": "Ted Hurst III",
-              "nfl_team": null,
-              "primary_position": null,
-              "selected_position": "BN",
-              "status": null
-            },
-            {
               "player_key": "470.p.34008",
               "player_name": "Alec Pierce",
               "nfl_team": null,
@@ -1787,7 +1787,7 @@
             },
             {
               "player_key": null,
-              "player_name": "Commanders",
+              "player_name": "Packers",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "DEF",
@@ -1807,8 +1807,8 @@
           "team_key": "470.l.26455.t.9",
           "team_id": 9,
           "record": "9-3-0",
-          "score": 0.0,
-          "projected_score": 123.49,
+          "score": 17.5,
+          "projected_score": 125.8,
           "roster": [
             {
               "player_key": "470.p.32671",
@@ -1980,8 +1980,8 @@
     {
       "matchup_id": "2026-w13-maine-moose--new-jersey-giants",
       "week": 13,
-      "status": "upcoming",
-      "status_label": "Upcoming",
+      "status": "live",
+      "status_label": "In Progress",
       "is_playoffs": false,
       "is_consolation": false,
       "is_tied": false,
@@ -2000,11 +2000,11 @@
           "team_id": 7,
           "record": "9-3-0",
           "score": 0.0,
-          "projected_score": 81.72,
+          "projected_score": 122.37,
           "roster": [
             {
-              "player_key": "470.p.40030",
-              "player_name": "C.J. Stroud",
+              "player_key": "470.p.40900",
+              "player_name": "Caleb Williams",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "QB",
@@ -2019,8 +2019,8 @@
               "status": null
             },
             {
-              "player_key": "470.p.41902",
-              "player_name": "Woody Marks",
+              "player_key": "470.p.34107",
+              "player_name": "Tyler Allgeier",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "RB",
@@ -2043,11 +2043,43 @@
               "status": null
             },
             {
+              "player_key": "470.p.29269",
+              "player_name": "Hunter Henry",
+              "nfl_team": null,
+              "primary_position": null,
+              "selected_position": "TE",
+              "status": null
+            },
+            {
+              "player_key": "470.p.33989",
+              "player_name": "Christian Watson",
+              "nfl_team": null,
+              "primary_position": null,
+              "selected_position": "W/R/T",
+              "status": null
+            },
+            {
               "player_key": "470.p.41799",
               "player_name": "Tyler Warren",
               "nfl_team": null,
               "primary_position": null,
-              "selected_position": "TE",
+              "selected_position": "BN",
+              "status": null
+            },
+            {
+              "player_key": "470.p.41902",
+              "player_name": "Woody Marks",
+              "nfl_team": null,
+              "primary_position": null,
+              "selected_position": "BN",
+              "status": null
+            },
+            {
+              "player_key": "470.p.40030",
+              "player_name": "C.J. Stroud",
+              "nfl_team": null,
+              "primary_position": null,
+              "selected_position": "BN",
               "status": null
             },
             {
@@ -2055,7 +2087,7 @@
               "player_name": "Dallas Goedert",
               "nfl_team": null,
               "primary_position": null,
-              "selected_position": "W/R/T",
+              "selected_position": "BN",
               "status": null
             },
             {
@@ -2067,40 +2099,8 @@
               "status": null
             },
             {
-              "player_key": "470.p.33989",
-              "player_name": "Christian Watson",
-              "nfl_team": null,
-              "primary_position": null,
-              "selected_position": "BN",
-              "status": null
-            },
-            {
-              "player_key": "470.p.40121",
-              "player_name": "Michael Wilson",
-              "nfl_team": null,
-              "primary_position": null,
-              "selected_position": "BN",
-              "status": null
-            },
-            {
-              "player_key": "470.p.40900",
-              "player_name": "Caleb Williams",
-              "nfl_team": null,
-              "primary_position": null,
-              "selected_position": "BN",
-              "status": null
-            },
-            {
               "player_key": "470.p.40126",
               "player_name": "Josh Downs",
-              "nfl_team": null,
-              "primary_position": null,
-              "selected_position": "BN",
-              "status": null
-            },
-            {
-              "player_key": "470.p.34107",
-              "player_name": "Tyler Allgeier",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "BN",
@@ -2124,7 +2124,7 @@
             },
             {
               "player_key": null,
-              "player_name": "Jets",
+              "player_name": "49ers",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "DEF",
@@ -2145,7 +2145,7 @@
           "team_id": 8,
           "record": "5-6-1",
           "score": 0.0,
-          "projected_score": 114.52,
+          "projected_score": 113.98,
           "roster": [
             {
               "player_key": "470.p.41060",
@@ -2323,7 +2323,48 @@
       }
     }
   ],
-  "weekly_facts": [],
+  "weekly_facts": [
+    {
+      "fact_id": "highest-score",
+      "label": "Highest score",
+      "value": 28.74,
+      "franchise_id": "van-cortlant-rangers",
+      "display_name": "Van Cortlant Rangers"
+    },
+    {
+      "fact_id": "lowest-score",
+      "label": "Lowest score",
+      "value": 0.0,
+      "franchise_id": "ayahuasca-rush",
+      "display_name": "Ayahuasca Rush"
+    },
+    {
+      "fact_id": "highest-combined",
+      "label": "Highest combined score",
+      "value": 42.74,
+      "matchup_id": "2026-w13-baseball-furies--van-cortlant-rangers"
+    },
+    {
+      "fact_id": "biggest-win",
+      "label": "Biggest lead",
+      "value": 24.9,
+      "matchup_id": "2026-w13-albany-kneelers--vegas-vandals"
+    },
+    {
+      "fact_id": "closest-game",
+      "label": "Closest game",
+      "value": 7.2,
+      "matchup_id": "2026-w13-ayahuasca-rush--crazy-wazs-team"
+    },
+    {
+      "fact_id": "longest-active-streak",
+      "label": "Longest active streak",
+      "value": 6,
+      "streak_type": "win",
+      "franchise_id": "maine-moose",
+      "display_name": "Maine Moose"
+    }
+  ],
   "record_watch": [],
   "power_rankings": {
     "status": "unavailable",
@@ -2346,7 +2387,7 @@
         "matchup_id": "2026-week-13-baseball-furies-vs-van-cortlant-rangers",
         "season": 2026,
         "week": 13,
-        "status": "preevent",
+        "status": "midevent",
         "participants": [
           {
             "franchise_id": "van-cortlant-rangers",
@@ -2370,7 +2411,7 @@
         "matchup_id": "2026-week-13-albany-kneelers-vs-vegas-vandals",
         "season": 2026,
         "week": 13,
-        "status": "preevent",
+        "status": "midevent",
         "participants": [
           {
             "franchise_id": "albany-kneelers",
@@ -2394,7 +2435,7 @@
         "matchup_id": "2026-week-13-ayahuasca-rush-vs-crazy-wazs-team",
         "season": 2026,
         "week": 13,
-        "status": "preevent",
+        "status": "midevent",
         "participants": [
           {
             "franchise_id": "ayahuasca-rush",
@@ -2418,7 +2459,7 @@
         "matchup_id": "2026-week-13-buffalo-bravado-vs-turnbull-acs",
         "season": 2026,
         "week": 13,
-        "status": "preevent",
+        "status": "midevent",
         "participants": [
           {
             "franchise_id": "buffalo-bravado",
@@ -2442,7 +2483,7 @@
         "matchup_id": "2026-week-13-greendale-human-beings-vs-north-town-ninnyhammers",
         "season": 2026,
         "week": 13,
-        "status": "preevent",
+        "status": "midevent",
         "participants": [
           {
             "franchise_id": "greendale-human-beings",
@@ -2466,7 +2507,7 @@
         "matchup_id": "2026-week-13-maine-moose-vs-new-jersey-giants",
         "season": 2026,
         "week": 13,
-        "status": "preevent",
+        "status": "midevent",
         "participants": [
           {
             "franchise_id": "maine-moose",
