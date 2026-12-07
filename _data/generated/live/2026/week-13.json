@@ -2,11 +2,11 @@
   "schema_version": 1,
   "season": 2026,
   "week": 13,
-  "generated_at": "2026-12-07T01:02:20Z",
+  "generated_at": "2026-12-07T09:51:57Z",
   "data_status": "ready",
   "freshness": {
     "status": "current",
-    "source_updated_at": "2026-12-07T01:02:20Z",
+    "source_updated_at": "2026-12-07T09:51:57Z",
     "label": "Updated from Yahoo"
   },
   "standings": [
@@ -323,7 +323,7 @@
           "team_id": 2,
           "record": "6-6-0",
           "score": 84.4,
-          "projected_score": 97.54,
+          "projected_score": 97.56,
           "roster": [
             {
               "player_key": "470.p.30123",
@@ -659,8 +659,8 @@
           "team_key": "470.l.26455.t.3",
           "team_id": 3,
           "record": "7-5-0",
-          "score": 105.06,
-          "projected_score": 132.01,
+          "score": 104.86,
+          "projected_score": 123.67,
           "roster": [
             {
               "player_key": "470.p.32696",
@@ -805,7 +805,7 @@
           "team_id": 5,
           "record": "6-6-0",
           "score": 84.8,
-          "projected_score": 91.3,
+          "projected_score": 91.21,
           "roster": [
             {
               "player_key": "470.p.40889",
@@ -1141,8 +1141,8 @@
           "team_key": "470.l.26455.t.10",
           "team_id": 10,
           "record": "3-9-0",
-          "score": 55.8,
-          "projected_score": 87.4,
+          "score": 68.8,
+          "projected_score": 88.63,
           "roster": [
             {
               "player_key": "470.p.30973",
@@ -1333,8 +1333,8 @@
           "team_key": "470.l.26455.t.4",
           "team_id": 4,
           "record": "5-7-0",
-          "score": 114.38,
-          "projected_score": 122.44,
+          "score": 118.38,
+          "projected_score": 118.38,
           "roster": [
             {
               "player_key": "470.p.30977",
@@ -1470,8 +1470,8 @@
           "team_key": "470.l.26455.t.11",
           "team_id": 11,
           "record": "6-6-0",
-          "score": 74.02,
-          "projected_score": 100.72,
+          "score": 84.02,
+          "projected_score": 99.73,
           "roster": [
             {
               "player_key": "470.p.34218",
@@ -1662,8 +1662,8 @@
           "team_key": "470.l.26455.t.6",
           "team_id": 6,
           "record": "6-6-0",
-          "score": 83.7,
-          "projected_score": 113.68,
+          "score": 93.9,
+          "projected_score": 111.4,
           "roster": [
             {
               "player_key": "470.p.40896",
@@ -1808,7 +1808,7 @@
           "team_id": 9,
           "record": "9-3-0",
           "score": 91.24,
-          "projected_score": 114.37,
+          "projected_score": 119.25,
           "roster": [
             {
               "player_key": "470.p.32671",
@@ -1819,16 +1819,16 @@
               "status": null
             },
             {
-              "player_key": "470.p.42654",
-              "player_name": "Jadarian Price",
+              "player_key": "470.p.33996",
+              "player_name": "Kenneth Walker III",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "RB",
               "status": null
             },
             {
-              "player_key": "470.p.33996",
-              "player_name": "Kenneth Walker III",
+              "player_key": "470.p.40707",
+              "player_name": "Emanuel Wilson",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "RB",
@@ -2000,7 +2000,7 @@
           "team_id": 7,
           "record": "9-3-0",
           "score": 128.76,
-          "projected_score": 140.86,
+          "projected_score": 140.91,
           "roster": [
             {
               "player_key": "470.p.40900",
@@ -2144,8 +2144,8 @@
           "team_key": "470.l.26455.t.8",
           "team_id": 8,
           "record": "5-6-1",
-          "score": 105.4,
-          "projected_score": 122.83,
+          "score": 119.2,
+          "projected_score": 119.2,
           "roster": [
             {
               "player_key": "470.p.41060",
@@ -2334,26 +2334,26 @@
     {
       "fact_id": "lowest-score",
       "label": "Lowest score",
-      "value": 55.8,
+      "value": 68.8,
       "franchise_id": "baseball-furies",
       "display_name": "The Baseball Furies"
     },
     {
       "fact_id": "highest-combined",
       "label": "Highest combined score",
-      "value": 234.16,
+      "value": 247.96,
       "matchup_id": "2026-w13-maine-moose--new-jersey-giants"
     },
     {
       "fact_id": "biggest-win",
       "label": "Biggest lead",
-      "value": 40.36,
+      "value": 34.36,
       "matchup_id": "2026-w13-buffalo-bravado--turnbull-acs"
     },
     {
       "fact_id": "closest-game",
       "label": "Closest game",
-      "value": 7.54,
+      "value": 2.66,
       "matchup_id": "2026-w13-greendale-human-beings--north-town-ninnyhammers"
     },
     {
