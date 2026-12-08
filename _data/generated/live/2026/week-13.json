@@ -3,11 +3,11 @@
   "season": 2026,
   "week": 13,
   "generated_at": "2026-12-07T23:40:08Z",
-  "data_status": "ready",
+  "data_status": "stale",
   "freshness": {
-    "status": "current",
+    "status": "stale",
     "source_updated_at": "2026-12-07T23:40:08Z",
-    "label": "Updated from Yahoo"
+    "label": "Last valid Yahoo snapshot"
   },
   "standings": [
     {
@@ -322,8 +322,8 @@
           "team_key": "470.l.26455.t.2",
           "team_id": 2,
           "record": "6-6-0",
-          "score": 84.4,
-          "projected_score": 97.6,
+          "score": 90.5,
+          "projected_score": 90.5,
           "roster": [
             {
               "player_key": "470.p.30123",
@@ -659,8 +659,8 @@
           "team_key": "470.l.26455.t.3",
           "team_id": 3,
           "record": "7-5-0",
-          "score": 104.86,
-          "projected_score": 123.61,
+          "score": 125.86,
+          "projected_score": 125.86,
           "roster": [
             {
               "player_key": "470.p.32696",
@@ -804,8 +804,8 @@
           "team_key": "470.l.26455.t.5",
           "team_id": 5,
           "record": "6-6-0",
-          "score": 84.8,
-          "projected_score": 91.16,
+          "score": 100.9,
+          "projected_score": 100.9,
           "roster": [
             {
               "player_key": "470.p.40889",
@@ -1141,8 +1141,8 @@
           "team_key": "470.l.26455.t.10",
           "team_id": 10,
           "record": "3-9-0",
-          "score": 68.8,
-          "projected_score": 88.49,
+          "score": 75.08,
+          "projected_score": 75.08,
           "roster": [
             {
               "player_key": "470.p.30973",
@@ -1470,8 +1470,8 @@
           "team_key": "470.l.26455.t.11",
           "team_id": 11,
           "record": "6-6-0",
-          "score": 84.02,
-          "projected_score": 99.63,
+          "score": 106.42,
+          "projected_score": 106.42,
           "roster": [
             {
               "player_key": "470.p.34218",
@@ -1662,8 +1662,8 @@
           "team_key": "470.l.26455.t.6",
           "team_id": 6,
           "record": "6-6-0",
-          "score": 93.9,
-          "projected_score": 110.58,
+          "score": 119.4,
+          "projected_score": 119.4,
           "roster": [
             {
               "player_key": "470.p.40896",
@@ -1807,8 +1807,8 @@
           "team_key": "470.l.26455.t.9",
           "team_id": 9,
           "record": "9-3-0",
-          "score": 91.24,
-          "projected_score": 119.92,
+          "score": 106.14,
+          "projected_score": 106.14,
           "roster": [
             {
               "player_key": "470.p.32671",
@@ -1999,8 +1999,8 @@
           "team_key": "470.l.26455.t.7",
           "team_id": 7,
           "record": "9-3-0",
-          "score": 128.76,
-          "projected_score": 140.83,
+          "score": 132.56,
+          "projected_score": 132.56,
           "roster": [
             {
               "player_key": "470.p.40900",
@@ -2327,34 +2327,34 @@
     {
       "fact_id": "highest-score",
       "label": "Highest score",
-      "value": 128.76,
+      "value": 132.56,
       "franchise_id": "maine-moose",
       "display_name": "Maine Moose"
     },
     {
       "fact_id": "lowest-score",
       "label": "Lowest score",
-      "value": 68.8,
+      "value": 75.08,
       "franchise_id": "baseball-furies",
       "display_name": "The Baseball Furies"
     },
     {
       "fact_id": "highest-combined",
       "label": "Highest combined score",
-      "value": 247.96,
+      "value": 251.76,
       "matchup_id": "2026-w13-maine-moose--new-jersey-giants"
     },
     {
       "fact_id": "biggest-win",
       "label": "Biggest lead",
-      "value": 34.36,
-      "matchup_id": "2026-w13-buffalo-bravado--turnbull-acs"
+      "value": 24.96,
+      "matchup_id": "2026-w13-ayahuasca-rush--crazy-wazs-team"
     },
     {
       "fact_id": "closest-game",
       "label": "Closest game",
-      "value": 2.66,
-      "matchup_id": "2026-w13-greendale-human-beings--north-town-ninnyhammers"
+      "value": 11.96,
+      "matchup_id": "2026-w13-buffalo-bravado--turnbull-acs"
     },
     {
       "fact_id": "longest-active-streak",
