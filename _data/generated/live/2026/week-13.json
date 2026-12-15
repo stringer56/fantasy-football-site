@@ -2,12 +2,12 @@
   "schema_version": 1,
   "season": 2026,
   "week": 13,
-  "generated_at": "2026-12-07T23:40:08Z",
-  "data_status": "stale",
+  "generated_at": "2026-12-15T16:51:50Z",
+  "data_status": "ready",
   "freshness": {
-    "status": "stale",
-    "source_updated_at": "2026-12-07T23:40:08Z",
-    "label": "Last valid Yahoo snapshot"
+    "status": "current",
+    "source_updated_at": "2026-12-15T16:51:50Z",
+    "label": "Final scores verified from Yahoo public scoreboard"
   },
   "standings": [
     {
@@ -303,12 +303,12 @@
     {
       "matchup_id": "2026-w13-albany-kneelers--vegas-vandals",
       "week": 13,
-      "status": "live",
-      "status_label": "In Progress",
+      "status": "final",
+      "status_label": "Final",
       "is_playoffs": false,
       "is_consolation": false,
       "is_tied": false,
-      "winner_franchise_id": null,
+      "winner_franchise_id": "vegas-vandals",
       "teams": [
         {
           "franchise_id": "albany-kneelers",
@@ -323,7 +323,7 @@
           "team_id": 2,
           "record": "6-6-0",
           "score": 90.5,
-          "projected_score": 90.5,
+          "projected_score": 106.19,
           "roster": [
             {
               "player_key": "470.p.30123",
@@ -468,7 +468,7 @@
           "team_id": 12,
           "record": "5-7-0",
           "score": 104.68,
-          "projected_score": 104.68,
+          "projected_score": 114.89,
           "roster": [
             {
               "player_key": "470.p.25812",
@@ -640,12 +640,12 @@
     {
       "matchup_id": "2026-w13-ayahuasca-rush--crazy-wazs-team",
       "week": 13,
-      "status": "live",
-      "status_label": "In Progress",
+      "status": "final",
+      "status_label": "Final",
       "is_playoffs": false,
       "is_consolation": false,
       "is_tied": false,
-      "winner_franchise_id": null,
+      "winner_franchise_id": "ayahuasca-rush",
       "teams": [
         {
           "franchise_id": "ayahuasca-rush",
@@ -660,7 +660,7 @@
           "team_id": 3,
           "record": "7-5-0",
           "score": 125.86,
-          "projected_score": 125.86,
+          "projected_score": 102.04,
           "roster": [
             {
               "player_key": "470.p.32696",
@@ -805,7 +805,7 @@
           "team_id": 5,
           "record": "6-6-0",
           "score": 100.9,
-          "projected_score": 100.9,
+          "projected_score": 90.53,
           "roster": [
             {
               "player_key": "470.p.40889",
@@ -985,12 +985,12 @@
     {
       "matchup_id": "2026-w13-baseball-furies--van-cortlant-rangers",
       "week": 13,
-      "status": "live",
-      "status_label": "In Progress",
+      "status": "final",
+      "status_label": "Final",
       "is_playoffs": false,
       "is_consolation": false,
       "is_tied": false,
-      "winner_franchise_id": null,
+      "winner_franchise_id": "van-cortlant-rangers",
       "teams": [
         {
           "franchise_id": "van-cortlant-rangers",
@@ -1005,7 +1005,7 @@
           "team_id": 1,
           "record": "4-7-1",
           "score": 96.14,
-          "projected_score": 96.14,
+          "projected_score": 99.51,
           "roster": [
             {
               "player_key": "470.p.9265",
@@ -1142,7 +1142,7 @@
           "team_id": 10,
           "record": "3-9-0",
           "score": 75.08,
-          "projected_score": 75.08,
+          "projected_score": 93.14,
           "roster": [
             {
               "player_key": "470.p.30973",
@@ -1314,12 +1314,12 @@
     {
       "matchup_id": "2026-w13-buffalo-bravado--turnbull-acs",
       "week": 13,
-      "status": "live",
-      "status_label": "In Progress",
+      "status": "final",
+      "status_label": "Final",
       "is_playoffs": false,
       "is_consolation": false,
       "is_tied": false,
-      "winner_franchise_id": null,
+      "winner_franchise_id": "buffalo-bravado",
       "teams": [
         {
           "franchise_id": "buffalo-bravado",
@@ -1334,7 +1334,7 @@
           "team_id": 4,
           "record": "5-7-0",
           "score": 118.38,
-          "projected_score": 118.38,
+          "projected_score": 123.66,
           "roster": [
             {
               "player_key": "470.p.30977",
@@ -1471,7 +1471,7 @@
           "team_id": 11,
           "record": "6-6-0",
           "score": 106.42,
-          "projected_score": 106.42,
+          "projected_score": 105.62,
           "roster": [
             {
               "player_key": "470.p.34218",
@@ -1643,12 +1643,12 @@
     {
       "matchup_id": "2026-w13-greendale-human-beings--north-town-ninnyhammers",
       "week": 13,
-      "status": "live",
-      "status_label": "In Progress",
+      "status": "final",
+      "status_label": "Final",
       "is_playoffs": false,
       "is_consolation": false,
       "is_tied": false,
-      "winner_franchise_id": null,
+      "winner_franchise_id": "greendale-human-beings",
       "teams": [
         {
           "franchise_id": "greendale-human-beings",
@@ -1663,7 +1663,7 @@
           "team_id": 6,
           "record": "6-6-0",
           "score": 119.4,
-          "projected_score": 119.4,
+          "projected_score": 119.58,
           "roster": [
             {
               "player_key": "470.p.40896",
@@ -1808,7 +1808,7 @@
           "team_id": 9,
           "record": "9-3-0",
           "score": 106.14,
-          "projected_score": 106.14,
+          "projected_score": 119.31,
           "roster": [
             {
               "player_key": "470.p.32671",
@@ -1980,12 +1980,12 @@
     {
       "matchup_id": "2026-w13-maine-moose--new-jersey-giants",
       "week": 13,
-      "status": "live",
-      "status_label": "In Progress",
+      "status": "final",
+      "status_label": "Final",
       "is_playoffs": false,
       "is_consolation": false,
       "is_tied": false,
-      "winner_franchise_id": null,
+      "winner_franchise_id": "maine-moose",
       "teams": [
         {
           "franchise_id": "maine-moose",
@@ -2000,7 +2000,7 @@
           "team_id": 7,
           "record": "9-3-0",
           "score": 132.56,
-          "projected_score": 132.56,
+          "projected_score": 123.46,
           "roster": [
             {
               "player_key": "470.p.40900",
@@ -2145,7 +2145,7 @@
           "team_id": 8,
           "record": "5-6-1",
           "score": 119.2,
-          "projected_score": 119.2,
+          "projected_score": 113.74,
           "roster": [
             {
               "player_key": "470.p.41060",
@@ -2355,14 +2355,6 @@
       "label": "Closest game",
       "value": 11.96,
       "matchup_id": "2026-w13-buffalo-bravado--turnbull-acs"
-    },
-    {
-      "fact_id": "longest-active-streak",
-      "label": "Longest active streak",
-      "value": 6,
-      "streak_type": "win",
-      "franchise_id": "maine-moose",
-      "display_name": "Maine Moose"
     }
   ],
   "record_watch": [],
