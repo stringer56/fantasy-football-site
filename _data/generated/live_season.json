@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "season": 2026,
-  "generated_at": "2026-12-16T07:53:51Z",
+  "generated_at": "2026-12-16T18:43:05Z",
   "data_status": "ready",
   "freshness": {
     "status": "current",
-    "source_updated_at": "2026-12-16T07:53:51Z",
+    "source_updated_at": "2026-12-16T18:43:05Z",
     "label": "Updated from Yahoo"
   },
   "source": {
@@ -46,7 +46,7 @@
     "end_date": null,
     "is_finished": false,
     "league_logo_url": null,
-    "source_update_timestamp": "2026-12-16T07:53:51Z"
+    "source_update_timestamp": "2026-12-16T18:43:05Z"
   },
   "standings": [
     {
@@ -362,7 +362,7 @@
           "team_id": 2,
           "record": "6-7-0",
           "score": 0.0,
-          "projected_score": 103.53,
+          "projected_score": 104.73,
           "roster": [
             {
               "player_key": "470.p.30123",
@@ -507,7 +507,7 @@
           "team_id": 10,
           "record": "3-10-0",
           "score": 0.0,
-          "projected_score": 114.97,
+          "projected_score": 117.4,
           "roster": [
             {
               "player_key": "470.p.30973",
@@ -699,7 +699,7 @@
           "team_id": 3,
           "record": "8-5-0",
           "score": 0.0,
-          "projected_score": 118.18,
+          "projected_score": 119.63,
           "roster": [
             {
               "player_key": "470.p.32696",
@@ -750,16 +750,16 @@
               "status": null
             },
             {
-              "player_key": "470.p.26699",
-              "player_name": "Keenan Allen",
+              "player_key": "470.p.42979",
+              "player_name": "Harrison Wallace III",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "W/R/T",
               "status": null
             },
             {
-              "player_key": "470.p.33100",
-              "player_name": "Rico Dowdle",
+              "player_key": "470.p.26699",
+              "player_name": "Keenan Allen",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "BN",
@@ -844,7 +844,7 @@
           "team_id": 9,
           "record": "9-4-0",
           "score": 0.0,
-          "projected_score": 133.11,
+          "projected_score": 131.21,
           "roster": [
             {
               "player_key": "470.p.32671",
@@ -863,8 +863,8 @@
               "status": null
             },
             {
-              "player_key": "470.p.40707",
-              "player_name": "Emanuel Wilson",
+              "player_key": "470.p.34207",
+              "player_name": "Isiah Pacheco",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "RB",
@@ -1036,7 +1036,7 @@
           "team_id": 4,
           "record": "6-7-0",
           "score": 0.0,
-          "projected_score": 115.18,
+          "projected_score": 97.35,
           "roster": [
             {
               "player_key": "470.p.30977",
@@ -1111,14 +1111,6 @@
               "status": null
             },
             {
-              "player_key": "470.p.41087",
-              "player_name": "Ryan Flournoy",
-              "nfl_team": null,
-              "primary_position": null,
-              "selected_position": "BN",
-              "status": null
-            },
-            {
               "player_key": "470.p.42712",
               "player_name": "Kaelon Black",
               "nfl_team": null,
@@ -1129,6 +1121,14 @@
             {
               "player_key": "470.p.33392",
               "player_name": "Kyle Pitts Sr.",
+              "nfl_team": null,
+              "primary_position": null,
+              "selected_position": "BN",
+              "status": null
+            },
+            {
+              "player_key": "470.p.40742",
+              "player_name": "Sean Tucker",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "BN",
@@ -1173,7 +1173,7 @@
           "team_id": 7,
           "record": "10-3-0",
           "score": 0.0,
-          "projected_score": 122.35,
+          "projected_score": 122.9,
           "roster": [
             {
               "player_key": "470.p.40900",
@@ -1373,7 +1373,7 @@
           "team_id": 5,
           "record": "6-7-0",
           "score": 0.0,
-          "projected_score": 93.32,
+          "projected_score": 93.11,
           "roster": [
             {
               "player_key": "470.p.40889",
@@ -1518,7 +1518,7 @@
           "team_id": 8,
           "record": "5-7-1",
           "score": 0.0,
-          "projected_score": 114.68,
+          "projected_score": 115.14,
           "roster": [
             {
               "player_key": "470.p.40875",
@@ -1718,7 +1718,7 @@
           "team_id": 6,
           "record": "7-6-0",
           "score": 0.0,
-          "projected_score": 119.99,
+          "projected_score": 120.28,
           "roster": [
             {
               "player_key": "470.p.40029",
@@ -1863,7 +1863,7 @@
           "team_id": 11,
           "record": "6-7-0",
           "score": 0.0,
-          "projected_score": 115.07,
+          "projected_score": 115.77,
           "roster": [
             {
               "player_key": "470.p.34218",
@@ -2055,7 +2055,7 @@
           "team_id": 1,
           "record": "5-7-1",
           "score": 0.0,
-          "projected_score": 112.05,
+          "projected_score": 111.59,
           "roster": [
             {
               "player_key": "470.p.9265",
@@ -2192,7 +2192,7 @@
           "team_id": 12,
           "record": "6-7-0",
           "score": 0.0,
-          "projected_score": 110.57,
+          "projected_score": 110.53,
           "roster": [
             {
               "player_key": "470.p.25812",
@@ -2385,7 +2385,7 @@
         "team_id": 1,
         "record": "5-7-1",
         "score": 0.0,
-        "projected_score": 112.05,
+        "projected_score": 111.59,
         "roster": [
           {
             "player_key": "470.p.9265",
@@ -2522,7 +2522,7 @@
         "team_id": 12,
         "record": "6-7-0",
         "score": 0.0,
-        "projected_score": 110.57,
+        "projected_score": 110.53,
         "roster": [
           {
             "player_key": "470.p.25812",
