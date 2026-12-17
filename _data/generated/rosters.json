@@ -453,11 +453,19 @@
           "status": null
         },
         {
+          "player_key": "470.p.42712",
+          "player_name": "Kaelon Black",
+          "nfl_team": null,
+          "primary_position": null,
+          "selected_position": "W/R/T",
+          "status": null
+        },
+        {
           "player_key": "470.p.31945",
           "player_name": "Justice Hill",
           "nfl_team": null,
           "primary_position": null,
-          "selected_position": "W/R/T",
+          "selected_position": "BN",
           "status": null
         },
         {
@@ -479,14 +487,6 @@
         {
           "player_key": "470.p.32705",
           "player_name": "D'Andre Swift",
-          "nfl_team": null,
-          "primary_position": null,
-          "selected_position": "BN",
-          "status": null
-        },
-        {
-          "player_key": "470.p.42712",
-          "player_name": "Kaelon Black",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "BN",
@@ -653,7 +653,7 @@
         },
         {
           "player_key": null,
-          "player_name": "Browns",
+          "player_name": "Cleveland",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "DEF",
@@ -1050,7 +1050,7 @@
         },
         {
           "player_key": null,
-          "player_name": "Lions",
+          "player_name": "Detroit",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "DEF",
@@ -1058,7 +1058,7 @@
         },
         {
           "player_key": null,
-          "player_name": "Rams",
+          "player_name": "Los Angeles",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "BN",
