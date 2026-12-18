@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "season": 2026,
-  "generated_at": "2026-12-18T07:52:35Z",
+  "generated_at": "2026-12-18T14:47:05Z",
   "data_status": "ready",
   "freshness": {
     "status": "current",
-    "source_updated_at": "2026-12-18T07:52:35Z",
+    "source_updated_at": "2026-12-18T14:47:05Z",
     "label": "Updated from Yahoo"
   },
   "source": {
@@ -46,7 +46,7 @@
     "end_date": null,
     "is_finished": false,
     "league_logo_url": null,
-    "source_update_timestamp": "2026-12-18T07:52:35Z"
+    "source_update_timestamp": "2026-12-18T14:47:05Z"
   },
   "standings": [
     {
@@ -362,7 +362,7 @@
           "team_id": 2,
           "record": "6-7-0",
           "score": 0.0,
-          "projected_score": 104.74,
+          "projected_score": 104.55,
           "roster": [
             {
               "player_key": "470.p.30123",
@@ -507,7 +507,7 @@
           "team_id": 10,
           "record": "3-10-0",
           "score": 0.0,
-          "projected_score": 118.38,
+          "projected_score": 118.55,
           "roster": [
             {
               "player_key": "470.p.30973",
@@ -699,7 +699,7 @@
           "team_id": 3,
           "record": "8-5-0",
           "score": 0.0,
-          "projected_score": 119.7,
+          "projected_score": 119.73,
           "roster": [
             {
               "player_key": "470.p.32696",
@@ -844,7 +844,7 @@
           "team_id": 9,
           "record": "9-4-0",
           "score": 18.8,
-          "projected_score": 132.21,
+          "projected_score": 132.45,
           "roster": [
             {
               "player_key": "470.p.32671",
@@ -1036,7 +1036,7 @@
           "team_id": 4,
           "record": "6-7-0",
           "score": 7.5,
-          "projected_score": 114.66,
+          "projected_score": 114.68,
           "roster": [
             {
               "player_key": "470.p.30977",
@@ -1173,7 +1173,7 @@
           "team_id": 7,
           "record": "10-3-0",
           "score": 14.0,
-          "projected_score": 123.63,
+          "projected_score": 123.87,
           "roster": [
             {
               "player_key": "470.p.40900",
@@ -1373,7 +1373,7 @@
           "team_id": 5,
           "record": "6-7-0",
           "score": 0.0,
-          "projected_score": 92.48,
+          "projected_score": 92.44,
           "roster": [
             {
               "player_key": "470.p.40889",
@@ -1518,7 +1518,7 @@
           "team_id": 8,
           "record": "5-7-1",
           "score": 0.0,
-          "projected_score": 114.85,
+          "projected_score": 114.78,
           "roster": [
             {
               "player_key": "470.p.40875",
@@ -1718,7 +1718,7 @@
           "team_id": 6,
           "record": "7-6-0",
           "score": 0.0,
-          "projected_score": 120.29,
+          "projected_score": 120.27,
           "roster": [
             {
               "player_key": "470.p.40029",
@@ -1863,7 +1863,7 @@
           "team_id": 11,
           "record": "6-7-0",
           "score": 29.58,
-          "projected_score": 122.11,
+          "projected_score": 122.14,
           "roster": [
             {
               "player_key": "470.p.34218",
@@ -2055,7 +2055,7 @@
           "team_id": 1,
           "record": "5-7-1",
           "score": 31.5,
-          "projected_score": 112.64,
+          "projected_score": 112.71,
           "roster": [
             {
               "player_key": "470.p.9265",
@@ -2192,7 +2192,7 @@
           "team_id": 12,
           "record": "6-7-0",
           "score": 21.7,
-          "projected_score": 108.24,
+          "projected_score": 108.19,
           "roster": [
             {
               "player_key": "470.p.25812",
@@ -2385,7 +2385,7 @@
         "team_id": 6,
         "record": "7-6-0",
         "score": 0.0,
-        "projected_score": 120.29,
+        "projected_score": 120.27,
         "roster": [
           {
             "player_key": "470.p.40029",
@@ -2530,7 +2530,7 @@
         "team_id": 11,
         "record": "6-7-0",
         "score": 29.58,
-        "projected_score": 122.11,
+        "projected_score": 122.14,
         "roster": [
           {
             "player_key": "470.p.34218",
@@ -2787,7 +2787,7 @@
           "team_id": 10,
           "record": "3-10-0",
           "score": 0.0,
-          "projected_score": 118.38,
+          "projected_score": 118.55,
           "roster": [
             {
               "player_key": "470.p.30973",
@@ -2948,7 +2948,7 @@
           "team_id": 9,
           "record": "9-4-0",
           "score": 18.8,
-          "projected_score": 132.21,
+          "projected_score": 132.45,
           "roster": [
             {
               "player_key": "470.p.32671",
@@ -3109,7 +3109,7 @@
           "team_id": 2,
           "record": "6-7-0",
           "score": 0.0,
-          "projected_score": 104.74,
+          "projected_score": 104.55,
           "roster": [
             {
               "player_key": "470.p.30123",
@@ -3278,7 +3278,7 @@
           "team_id": 7,
           "record": "10-3-0",
           "score": 14.0,
-          "projected_score": 123.63,
+          "projected_score": 123.87,
           "roster": [
             {
               "player_key": "470.p.40900",
@@ -3447,7 +3447,7 @@
           "team_id": 8,
           "record": "5-7-1",
           "score": 0.0,
-          "projected_score": 114.85,
+          "projected_score": 114.78,
           "roster": [
             {
               "player_key": "470.p.40875",
@@ -3616,7 +3616,7 @@
           "team_id": 11,
           "record": "6-7-0",
           "score": 29.58,
-          "projected_score": 122.11,
+          "projected_score": 122.14,
           "roster": [
             {
               "player_key": "470.p.34218",
@@ -3777,7 +3777,7 @@
           "team_id": 4,
           "record": "6-7-0",
           "score": 7.5,
-          "projected_score": 114.66,
+          "projected_score": 114.68,
           "roster": [
             {
               "player_key": "470.p.30977",
@@ -3938,7 +3938,7 @@
           "team_id": 5,
           "record": "6-7-0",
           "score": 0.0,
-          "projected_score": 92.48,
+          "projected_score": 92.44,
           "roster": [
             {
               "player_key": "470.p.40889",
@@ -4107,7 +4107,7 @@
           "team_id": 3,
           "record": "8-5-0",
           "score": 0.0,
-          "projected_score": 119.7,
+          "projected_score": 119.73,
           "roster": [
             {
               "player_key": "470.p.32696",
@@ -4276,7 +4276,7 @@
           "team_id": 6,
           "record": "7-6-0",
           "score": 0.0,
-          "projected_score": 120.29,
+          "projected_score": 120.27,
           "roster": [
             {
               "player_key": "470.p.40029",
@@ -4445,7 +4445,7 @@
           "team_id": 12,
           "record": "6-7-0",
           "score": 21.7,
-          "projected_score": 108.24,
+          "projected_score": 108.19,
           "roster": [
             {
               "player_key": "470.p.25812",
@@ -4606,7 +4606,7 @@
           "team_id": 1,
           "record": "5-7-1",
           "score": 31.5,
-          "projected_score": 112.64,
+          "projected_score": 112.71,
           "roster": [
             {
               "player_key": "470.p.9265",
