@@ -453,11 +453,19 @@
           "status": null
         },
         {
+          "player_key": "470.p.32705",
+          "player_name": "D'Andre Swift",
+          "nfl_team": null,
+          "primary_position": null,
+          "selected_position": "W/R/T",
+          "status": null
+        },
+        {
           "player_key": "470.p.42712",
           "player_name": "Kaelon Black",
           "nfl_team": null,
           "primary_position": null,
-          "selected_position": "W/R/T",
+          "selected_position": "BN",
           "status": null
         },
         {
@@ -479,14 +487,6 @@
         {
           "player_key": "470.p.33398",
           "player_name": "DeVonta Smith",
-          "nfl_team": null,
-          "primary_position": null,
-          "selected_position": "BN",
-          "status": null
-        },
-        {
-          "player_key": "470.p.32705",
-          "player_name": "D'Andre Swift",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "BN",
@@ -1160,14 +1160,6 @@
           "status": null
         },
         {
-          "player_key": "470.p.33389",
-          "player_name": "Trevor Lawrence",
-          "nfl_team": null,
-          "primary_position": null,
-          "selected_position": "BN",
-          "status": null
-        },
-        {
           "player_key": "470.p.29235",
           "player_name": "Jared Goff",
           "nfl_team": null,
@@ -1185,10 +1177,18 @@
         },
         {
           "player_key": null,
-          "player_name": "Vikings",
+          "player_name": "Packers",
           "nfl_team": null,
           "primary_position": null,
           "selected_position": "DEF",
+          "status": null
+        },
+        {
+          "player_key": null,
+          "player_name": "Vikings",
+          "nfl_team": null,
+          "primary_position": null,
+          "selected_position": "BN",
           "status": null
         }
       ]
