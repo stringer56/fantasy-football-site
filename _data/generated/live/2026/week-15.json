@@ -2,11 +2,11 @@
   "schema_version": 1,
   "season": 2026,
   "week": 15,
-  "generated_at": "2026-12-19T08:01:17Z",
+  "generated_at": "2026-12-19T14:13:25Z",
   "data_status": "ready",
   "freshness": {
     "status": "current",
-    "source_updated_at": "2026-12-19T08:01:17Z",
+    "source_updated_at": "2026-12-19T14:13:25Z",
     "label": "Updated from Yahoo"
   },
   "standings": [
@@ -323,7 +323,7 @@
           "team_id": 2,
           "record": "6-7-0",
           "score": 0.0,
-          "projected_score": 104.81,
+          "projected_score": 104.8,
           "roster": [
             {
               "player_key": "470.p.30123",
@@ -468,7 +468,7 @@
           "team_id": 10,
           "record": "3-10-0",
           "score": 0.0,
-          "projected_score": 118.51,
+          "projected_score": 118.57,
           "roster": [
             {
               "player_key": "470.p.30973",
@@ -584,7 +584,7 @@
             },
             {
               "player_key": null,
-              "player_name": "Houston",
+              "player_name": "Texans",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "DEF",
@@ -660,7 +660,7 @@
           "team_id": 3,
           "record": "8-5-0",
           "score": 0.0,
-          "projected_score": 120.4,
+          "projected_score": 120.77,
           "roster": [
             {
               "player_key": "470.p.32696",
@@ -805,7 +805,7 @@
           "team_id": 9,
           "record": "9-4-0",
           "score": 18.8,
-          "projected_score": 129.24,
+          "projected_score": 129.3,
           "roster": [
             {
               "player_key": "470.p.32671",
@@ -818,14 +818,6 @@
             {
               "player_key": "470.p.33996",
               "player_name": "Kenneth Walker III",
-              "nfl_team": null,
-              "primary_position": null,
-              "selected_position": "RB",
-              "status": null
-            },
-            {
-              "player_key": "470.p.34207",
-              "player_name": "Isiah Pacheco",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "RB",
@@ -904,6 +896,14 @@
               "status": null
             },
             {
+              "player_key": "470.p.33100",
+              "player_name": "Rico Dowdle",
+              "nfl_team": null,
+              "primary_position": null,
+              "selected_position": "BN",
+              "status": null
+            },
+            {
               "player_key": "470.p.31482",
               "player_name": "Eddy Pineiro",
               "nfl_team": null,
@@ -913,7 +913,7 @@
             },
             {
               "player_key": null,
-              "player_name": "Green Bay",
+              "player_name": "Packers",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "DEF",
@@ -921,7 +921,7 @@
             },
             {
               "player_key": null,
-              "player_name": "Minnesota",
+              "player_name": "Vikings",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "BN",
@@ -997,7 +997,7 @@
           "team_id": 4,
           "record": "6-7-0",
           "score": 7.5,
-          "projected_score": 115.35,
+          "projected_score": 115.28,
           "roster": [
             {
               "player_key": "470.p.30977",
@@ -1134,7 +1134,7 @@
           "team_id": 7,
           "record": "10-3-0",
           "score": 14.0,
-          "projected_score": 125.12,
+          "projected_score": 125.13,
           "roster": [
             {
               "player_key": "470.p.40900",
@@ -1334,7 +1334,7 @@
           "team_id": 5,
           "record": "6-7-0",
           "score": 0.0,
-          "projected_score": 83.63,
+          "projected_score": 83.49,
           "roster": [
             {
               "player_key": "470.p.40889",
@@ -1479,7 +1479,7 @@
           "team_id": 8,
           "record": "5-7-1",
           "score": 0.0,
-          "projected_score": 115.0,
+          "projected_score": 115.05,
           "roster": [
             {
               "player_key": "470.p.40875",
@@ -1679,7 +1679,7 @@
           "team_id": 6,
           "record": "7-6-0",
           "score": 0.0,
-          "projected_score": 121.19,
+          "projected_score": 121.13,
           "roster": [
             {
               "player_key": "470.p.40029",
@@ -1803,7 +1803,7 @@
             },
             {
               "player_key": null,
-              "player_name": "Chicago",
+              "player_name": "Bears",
               "nfl_team": null,
               "primary_position": null,
               "selected_position": "DEF",
@@ -1824,7 +1824,7 @@
           "team_id": 11,
           "record": "6-7-0",
           "score": 29.58,
-          "projected_score": 123.17,
+          "projected_score": 123.09,
           "roster": [
             {
               "player_key": "470.p.34218",
@@ -2016,7 +2016,7 @@
           "team_id": 1,
           "record": "5-7-1",
           "score": 31.5,
-          "projected_score": 113.15,
+          "projected_score": 113.14,
           "roster": [
             {
               "player_key": "470.p.9265",
@@ -2153,7 +2153,7 @@
           "team_id": 12,
           "record": "6-7-0",
           "score": 21.7,
-          "projected_score": 108.9,
+          "projected_score": 108.87,
           "roster": [
             {
               "player_key": "470.p.25812",
