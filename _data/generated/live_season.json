@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "season": 2026,
-  "generated_at": "2026-12-19T21:43:09Z",
+  "generated_at": "2026-12-20T00:06:35Z",
   "data_status": "ready",
   "freshness": {
     "status": "current",
-    "source_updated_at": "2026-12-19T21:43:09Z",
+    "source_updated_at": "2026-12-20T00:06:35Z",
     "label": "Updated from Yahoo"
   },
   "source": {
@@ -46,7 +46,7 @@
     "end_date": null,
     "is_finished": false,
     "league_logo_url": null,
-    "source_update_timestamp": "2026-12-19T21:43:09Z"
+    "source_update_timestamp": "2026-12-20T00:06:35Z"
   },
   "standings": [
     {
@@ -361,8 +361,8 @@
           "team_key": "470.l.26455.t.2",
           "team_id": 2,
           "record": "6-7-0",
-          "score": 0.0,
-          "projected_score": 105.04,
+          "score": 4.0,
+          "projected_score": 99.04,
           "roster": [
             {
               "player_key": "470.p.30123",
@@ -506,8 +506,8 @@
           "team_key": "470.l.26455.t.10",
           "team_id": 10,
           "record": "3-10-0",
-          "score": 0.0,
-          "projected_score": 118.35,
+          "score": 21.4,
+          "projected_score": 120.52,
           "roster": [
             {
               "player_key": "470.p.30973",
@@ -698,8 +698,8 @@
           "team_key": "470.l.26455.t.3",
           "team_id": 3,
           "record": "8-5-0",
-          "score": 0.0,
-          "projected_score": 120.45,
+          "score": 8.0,
+          "projected_score": 114.65,
           "roster": [
             {
               "player_key": "470.p.32696",
@@ -843,8 +843,8 @@
           "team_key": "470.l.26455.t.9",
           "team_id": 9,
           "record": "9-4-0",
-          "score": 18.8,
-          "projected_score": 137.21,
+          "score": 33.8,
+          "projected_score": 137.13,
           "roster": [
             {
               "player_key": "470.p.32671",
@@ -1173,7 +1173,7 @@
           "team_id": 7,
           "record": "10-3-0",
           "score": 14.0,
-          "projected_score": 124.73,
+          "projected_score": 124.66,
           "roster": [
             {
               "player_key": "470.p.40900",
@@ -1372,8 +1372,8 @@
           "team_key": "470.l.26455.t.5",
           "team_id": 5,
           "record": "6-7-0",
-          "score": 0.0,
-          "projected_score": 83.18,
+          "score": 5.3,
+          "projected_score": 84.26,
           "roster": [
             {
               "player_key": "470.p.40889",
@@ -1518,7 +1518,7 @@
           "team_id": 8,
           "record": "5-7-1",
           "score": 0.0,
-          "projected_score": 113.74,
+          "projected_score": 113.63,
           "roster": [
             {
               "player_key": "470.p.40875",
@@ -1717,8 +1717,8 @@
           "team_key": "470.l.26455.t.6",
           "team_id": 6,
           "record": "7-6-0",
-          "score": 0.0,
-          "projected_score": 121.02,
+          "score": 7.2,
+          "projected_score": 116.44,
           "roster": [
             {
               "player_key": "470.p.40029",
@@ -1863,7 +1863,7 @@
           "team_id": 11,
           "record": "6-7-0",
           "score": 29.58,
-          "projected_score": 123.16,
+          "projected_score": 123.1,
           "roster": [
             {
               "player_key": "470.p.34218",
@@ -2055,7 +2055,7 @@
           "team_id": 1,
           "record": "5-7-1",
           "score": 31.5,
-          "projected_score": 112.92,
+          "projected_score": 112.93,
           "roster": [
             {
               "player_key": "470.p.9265",
@@ -2191,8 +2191,8 @@
           "team_key": "470.l.26455.t.12",
           "team_id": 12,
           "record": "6-7-0",
-          "score": 21.7,
-          "projected_score": 108.79,
+          "score": 28.3,
+          "projected_score": 105.95,
           "roster": [
             {
               "player_key": "470.p.25812",
@@ -2384,8 +2384,8 @@
         "team_key": "470.l.26455.t.6",
         "team_id": 6,
         "record": "7-6-0",
-        "score": 0.0,
-        "projected_score": 121.02,
+        "score": 7.2,
+        "projected_score": 116.44,
         "roster": [
           {
             "player_key": "470.p.40029",
@@ -2530,7 +2530,7 @@
         "team_id": 11,
         "record": "6-7-0",
         "score": 29.58,
-        "projected_score": 123.16,
+        "projected_score": 123.1,
         "roster": [
           {
             "player_key": "470.p.34218",
@@ -2703,34 +2703,34 @@
     {
       "fact_id": "highest-score",
       "label": "Highest score",
-      "value": 31.5,
-      "franchise_id": "van-cortlant-rangers",
-      "display_name": "Van Cortlant Rangers"
+      "value": 33.8,
+      "franchise_id": "north-town-ninnyhammers",
+      "display_name": "North town Ninnyhammers"
     },
     {
       "fact_id": "lowest-score",
       "label": "Lowest score",
       "value": 0.0,
-      "franchise_id": "ayahuasca-rush",
-      "display_name": "Ayahuasca Rush"
+      "franchise_id": "new-jersey-giants",
+      "display_name": "New Jersey Giants"
     },
     {
       "fact_id": "highest-combined",
       "label": "Highest combined score",
-      "value": 53.2,
+      "value": 59.8,
       "matchup_id": "2026-w15-van-cortlant-rangers--vegas-vandals"
     },
     {
       "fact_id": "biggest-win",
       "label": "Biggest lead",
-      "value": 29.58,
-      "matchup_id": "2026-w15-greendale-human-beings--turnbull-acs"
+      "value": 25.8,
+      "matchup_id": "2026-w15-ayahuasca-rush--north-town-ninnyhammers"
     },
     {
       "fact_id": "closest-game",
       "label": "Closest game",
-      "value": 6.5,
-      "matchup_id": "2026-w15-buffalo-bravado--maine-moose"
+      "value": 3.2,
+      "matchup_id": "2026-w15-van-cortlant-rangers--vegas-vandals"
     },
     {
       "fact_id": "longest-active-streak",
@@ -2746,8 +2746,8 @@
     {
       "headline_id": "week-15:high-score",
       "category": "Week in Review",
-      "headline": "Van Cortlant Rangers leads Week 15 scoring",
-      "detail": "The week's current high is 31.50 points.",
+      "headline": "North town Ninnyhammers leads Week 15 scoring",
+      "detail": "The week's current high is 33.80 points.",
       "week": 15,
       "source": "normalized_yahoo",
       "path": "/2026/week/15/"
@@ -2786,8 +2786,8 @@
           "team_key": "470.l.26455.t.10",
           "team_id": 10,
           "record": "3-10-0",
-          "score": 0.0,
-          "projected_score": 118.35,
+          "score": 21.4,
+          "projected_score": 120.52,
           "roster": [
             {
               "player_key": "470.p.30973",
@@ -2947,8 +2947,8 @@
           "team_key": "470.l.26455.t.9",
           "team_id": 9,
           "record": "9-4-0",
-          "score": 18.8,
-          "projected_score": 137.21,
+          "score": 33.8,
+          "projected_score": 137.13,
           "roster": [
             {
               "player_key": "470.p.32671",
@@ -3108,8 +3108,8 @@
           "team_key": "470.l.26455.t.2",
           "team_id": 2,
           "record": "6-7-0",
-          "score": 0.0,
-          "projected_score": 105.04,
+          "score": 4.0,
+          "projected_score": 99.04,
           "roster": [
             {
               "player_key": "470.p.30123",
@@ -3278,7 +3278,7 @@
           "team_id": 7,
           "record": "10-3-0",
           "score": 14.0,
-          "projected_score": 124.73,
+          "projected_score": 124.66,
           "roster": [
             {
               "player_key": "470.p.40900",
@@ -3447,7 +3447,7 @@
           "team_id": 8,
           "record": "5-7-1",
           "score": 0.0,
-          "projected_score": 113.74,
+          "projected_score": 113.63,
           "roster": [
             {
               "player_key": "470.p.40875",
@@ -3616,7 +3616,7 @@
           "team_id": 11,
           "record": "6-7-0",
           "score": 29.58,
-          "projected_score": 123.16,
+          "projected_score": 123.1,
           "roster": [
             {
               "player_key": "470.p.34218",
@@ -3937,8 +3937,8 @@
           "team_key": "470.l.26455.t.5",
           "team_id": 5,
           "record": "6-7-0",
-          "score": 0.0,
-          "projected_score": 83.18,
+          "score": 5.3,
+          "projected_score": 84.26,
           "roster": [
             {
               "player_key": "470.p.40889",
@@ -4106,8 +4106,8 @@
           "team_key": "470.l.26455.t.3",
           "team_id": 3,
           "record": "8-5-0",
-          "score": 0.0,
-          "projected_score": 120.45,
+          "score": 8.0,
+          "projected_score": 114.65,
           "roster": [
             {
               "player_key": "470.p.32696",
@@ -4275,8 +4275,8 @@
           "team_key": "470.l.26455.t.6",
           "team_id": 6,
           "record": "7-6-0",
-          "score": 0.0,
-          "projected_score": 121.02,
+          "score": 7.2,
+          "projected_score": 116.44,
           "roster": [
             {
               "player_key": "470.p.40029",
@@ -4444,8 +4444,8 @@
           "team_key": "470.l.26455.t.12",
           "team_id": 12,
           "record": "6-7-0",
-          "score": 21.7,
-          "projected_score": 108.79,
+          "score": 28.3,
+          "projected_score": 105.95,
           "roster": [
             {
               "player_key": "470.p.25812",
@@ -4606,7 +4606,7 @@
           "team_id": 1,
           "record": "5-7-1",
           "score": 31.5,
-          "projected_score": 112.92,
+          "projected_score": 112.93,
           "roster": [
             {
               "player_key": "470.p.9265",
