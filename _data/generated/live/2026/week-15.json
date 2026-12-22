@@ -2,11 +2,11 @@
   "schema_version": 1,
   "season": 2026,
   "week": 15,
-  "generated_at": "2026-12-22T01:13:32Z",
+  "generated_at": "2026-12-22T07:37:11Z",
   "data_status": "ready",
   "freshness": {
     "status": "current",
-    "source_updated_at": "2026-12-22T01:13:32Z",
+    "source_updated_at": "2026-12-22T07:37:11Z",
     "label": "Updated from Yahoo"
   },
   "standings": [
@@ -322,8 +322,8 @@
           "team_key": "470.l.26455.t.2",
           "team_id": 2,
           "record": "6-7-0",
-          "score": 58.0,
-          "projected_score": 86.09,
+          "score": 73.16,
+          "projected_score": 73.16,
           "roster": [
             {
               "player_key": "470.p.30123",
@@ -659,8 +659,8 @@
           "team_key": "470.l.26455.t.3",
           "team_id": 3,
           "record": "8-5-0",
-          "score": 152.0,
-          "projected_score": 164.79,
+          "score": 166.4,
+          "projected_score": 166.4,
           "roster": [
             {
               "player_key": "470.p.32696",
@@ -804,8 +804,8 @@
           "team_key": "470.l.26455.t.9",
           "team_id": 9,
           "record": "9-4-0",
-          "score": 105.28,
-          "projected_score": 125.92,
+          "score": 129.58,
+          "projected_score": 129.58,
           "roster": [
             {
               "player_key": "470.p.32671",
@@ -1333,8 +1333,8 @@
           "team_key": "470.l.26455.t.5",
           "team_id": 5,
           "record": "6-7-0",
-          "score": 81.8,
-          "projected_score": 90.21,
+          "score": 83.5,
+          "projected_score": 83.5,
           "roster": [
             {
               "player_key": "470.p.40889",
@@ -2015,8 +2015,8 @@
           "team_key": "470.l.26455.t.1",
           "team_id": 1,
           "record": "5-7-1",
-          "score": 87.1,
-          "projected_score": 106.62,
+          "score": 101.0,
+          "projected_score": 101.0,
           "roster": [
             {
               "player_key": "470.p.9265",
@@ -2327,27 +2327,27 @@
     {
       "fact_id": "highest-score",
       "label": "Highest score",
-      "value": 152.0,
+      "value": 166.4,
       "franchise_id": "ayahuasca-rush",
       "display_name": "Ayahuasca Rush"
     },
     {
       "fact_id": "lowest-score",
       "label": "Lowest score",
-      "value": 58.0,
+      "value": 73.16,
       "franchise_id": "albany-kneelers",
       "display_name": "Albany Redskins"
     },
     {
       "fact_id": "highest-combined",
       "label": "Highest combined score",
-      "value": 272.28,
-      "matchup_id": "2026-w15-buffalo-bravado--maine-moose"
+      "value": 295.98,
+      "matchup_id": "2026-w15-ayahuasca-rush--north-town-ninnyhammers"
     },
     {
       "fact_id": "biggest-win",
       "label": "Biggest lead",
-      "value": 46.72,
+      "value": 36.82,
       "matchup_id": "2026-w15-ayahuasca-rush--north-town-ninnyhammers"
     },
     {
@@ -2366,18 +2366,6 @@
     }
   ],
   "record_watch": [
-    {
-      "event_id": "2026-w15-ayahuasca-rush--north-town-ninnyhammers:ayahuasca-rush:weekly-score:record-watch",
-      "type": "weekly_score",
-      "level": "Record Watch",
-      "final": false,
-      "franchise_id": "ayahuasca-rush",
-      "display_name": "Ayahuasca Rush",
-      "value": 152.0,
-      "threshold": 162.2,
-      "difference": 10.2,
-      "message": "Ayahuasca Rush is 10.20 points from the verified Top-25 cutoff."
-    },
     {
       "event_id": "2026-w15-buffalo-bravado--maine-moose:maine-moose:weekly-score:record-watch",
       "type": "weekly_score",
